@@ -1,0 +1,38 @@
+name: Daily collect
+
+on:
+  schedule:
+    # 09:00 Asia/Shanghai = 01:00 UTC
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run collect
+        env:
+          ENABLE_SCHEDULER: "false"
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_RSS_FEEDS: ${{ secrets.X_RSS_FEEDS }}
+      - name: Commit updated catalog
+        run: |
+          git config user.name "solo-ai-radar"
+          git config user.email "radar@users.noreply.github.com"
+          git add data/tools.json
+          if git diff --cached --quiet; then
+            echo "No catalog changes"
+          else
+            git commit -m "chore: daily solo AI radar collection"
+            git push
+          fi
