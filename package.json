@@ -1,0 +1,35 @@
+{
+  "name": "solo-ai-radar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "超级个体 APP — 独立自动采集的开源/闭源工具热榜",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build && node scripts/migrate.mjs",
+    "start": "next start --port 3000",
+    "collect": "tsx scripts/collect.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test scripts/test-v2.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "google-play-scraper": "^10.1.4",
+    "next": "^16.5.3",
+    "node-cron": "^4.7.0",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}

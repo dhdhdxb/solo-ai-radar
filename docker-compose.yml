@@ -1,0 +1,16 @@
+services:
+  radar:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - radar-data:/app/data
+    environment:
+      NODE_ENV: production
+      ENABLE_SCHEDULER: "true"
+      TZ: Asia/Shanghai
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-}
+    restart: unless-stopped
+
+volumes:
+  radar-data:

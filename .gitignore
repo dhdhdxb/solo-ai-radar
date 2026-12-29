@@ -1,0 +1,17 @@
+node_modules
+.next
+dist
+out
+.pglite
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+data/runtime-status.json
+data/radar.sqlite
+data/radar.sqlite-*
+data/backups/*.sqlite
+data/backups/catalog-*.json
+data/backups/tools-*-admin.json
+tsconfig.tsbuildinfo
