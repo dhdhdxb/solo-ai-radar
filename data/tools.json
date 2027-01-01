@@ -1,113 +1,113 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:46:33.900Z",
+  "updatedAt": "2027-01-01T07:57:52.218Z",
   "lastCollect": {
     "running": false,
-    "startedAt": "2026-12-31T07:46:25.986Z",
-    "finishedAt": "2026-12-31T07:46:33.880Z",
-    "lastRunAt": "2026-12-31T07:46:33.880Z",
+    "startedAt": "2027-01-01T07:57:44.413Z",
+    "finishedAt": "2027-01-01T07:57:52.190Z",
+    "lastRunAt": "2027-01-01T07:57:52.190Z",
     "trigger": "cli",
-    "message": "找完了：新收录 12 个，更新 73 个",
+    "message": "找完了：新收录 12 个，更新 72 个",
     "added": 12,
-    "updated": 73,
-    "total": 175,
+    "updated": 72,
+    "total": 187,
     "sources": {
       "GitHub": {
         "ok": true,
-        "count": 59,
+        "count": 55,
         "kept": 8,
-        "ms": 2809,
+        "ms": 1598,
         "error": null
       },
       "Hacker News": {
         "ok": true,
         "count": 60,
-        "kept": 2,
-        "ms": 744,
+        "kept": 7,
+        "ms": 862,
         "error": null
       },
       "Product Hunt": {
         "ok": true,
         "count": 50,
-        "kept": 2,
-        "ms": 434,
+        "kept": 3,
+        "ms": 565,
         "error": null
       },
       "Reddit": {
         "ok": false,
         "count": 0,
         "kept": 0,
-        "ms": 697,
+        "ms": 931,
         "error": "HTTP 403 for www.reddit.com"
       },
       "App Store": {
         "ok": true,
         "count": 125,
         "kept": 8,
-        "ms": 4420,
+        "ms": 3741,
         "error": null
       },
       "Google Play": {
         "ok": true,
         "count": 96,
         "kept": 8,
-        "ms": 4212,
+        "ms": 5365,
         "error": null
       },
       "Hugging Face": {
         "ok": true,
         "count": 30,
         "kept": 8,
-        "ms": 1150,
+        "ms": 1371,
         "error": null
       },
       "V2EX": {
         "ok": true,
         "count": 10,
         "kept": 8,
-        "ms": 582,
+        "ms": 725,
         "error": null
       },
       "Artificial Analysis": {
         "ok": true,
         "count": 12,
         "kept": 8,
-        "ms": 612,
+        "ms": 780,
         "error": null
       },
       "AlternativeTo": {
         "ok": false,
         "count": 0,
         "kept": 0,
-        "ms": 539,
+        "ms": 726,
         "error": "HTTP 403 for alternativeto.net; HTTP 403 for alternativeto.net"
       },
       "浏览器扩展": {
         "ok": true,
         "count": 92,
         "kept": 8,
-        "ms": 6753,
+        "ms": 5986,
         "error": null
       },
       "Mac 应用": {
         "ok": true,
         "count": 101,
         "kept": 8,
-        "ms": 2748,
+        "ms": 2832,
         "error": null
       },
       "AI 工具目录": {
         "ok": true,
         "count": 10,
         "kept": 8,
-        "ms": 4414,
+        "ms": 3910,
         "error": null
       },
       "官方更新": {
         "ok": true,
-        "count": 17,
-        "kept": 17,
-        "ms": 2948,
+        "count": 16,
+        "kept": 16,
+        "ms": 3000,
         "error": null
       },
       "X": {
@@ -136,7 +136,7 @@
       "useCase": "比如：客户要一个能卡住线材的小支架，你先口述尺寸，打出样品看结不结实，再决定要不要开模。",
       "meta": "Web / Desktop · Claude Pro 起 · 对标传统 CAD · 编辑精选 · 2026-12-21",
       "stars": null,
-      "heat": 55.64041236043337,
+      "heat": 43.426179013132426,
       "language": null,
       "pricing": "Claude Pro / Max / Ultra 测试版",
       "alternative": "OpenDesign",
@@ -160,14 +160,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 76,
-        "growth": 40,
-        "solo": 68,
+        "value": 74,
+        "growth": 30,
+        "solo": 66,
         "cross": 66,
         "innovation": 44,
         "price": 78,
         "ease": 84,
-        "total": 64
+        "total": 61
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -191,7 +191,7 @@
       "useCase": "比如：你把一集短剧脚本丢进去，先出一版人物不跑样的动画样片，发给粉丝看反馈再继续做下一集。",
       "meta": "Web · 付费方案 · 对标传统动画外包 · 编辑精选 · 2026-12-19",
       "stars": null,
-      "heat": 55.62491810819736,
+      "heat": 43.42323576876292,
       "language": null,
       "pricing": "Higgsfield 付费方案",
       "alternative": "Cinetic",
@@ -215,14 +215,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 72,
-        "growth": 40,
-        "solo": 69,
-        "cross": 61,
+        "value": 70,
+        "growth": 30,
+        "solo": 67,
+        "cross": 60,
         "innovation": 50,
         "price": 78,
         "ease": 84,
-        "total": 63
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -245,7 +245,7 @@
       "useCase": "比如：早上打开苹果电脑，让助手把昨天的报价单改完、把文件夹归好，你去回客户消息。",
       "meta": "macOS · 免费，自带订阅 · 对标 Claude Code / Codex 桌面端 · 编辑精选 · 2026-12-17",
       "stars": null,
-      "heat": 55.61701478473751,
+      "heat": 43.42173416558855,
       "language": null,
       "pricing": "免费，使用已有 Claude / ChatGPT 订阅",
       "alternative": "agentic-awesome-skills",
@@ -269,14 +269,14 @@
         "Dinghy Chat"
       ],
       "score": {
-        "value": 82,
-        "growth": 40,
+        "value": 80,
+        "growth": 30,
         "solo": 73,
         "cross": 58,
         "innovation": 44,
         "price": 78,
         "ease": 84,
-        "total": 65
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -299,7 +299,7 @@
       "useCase": "比如：海报已经发出去了，客户只想改标题和产品图，你拆开图层单独改，不用整张重画。",
       "meta": "Web / API · 按张计费 · 对标分层设计工具 · 编辑精选 · 2026-12",
       "stars": null,
-      "heat": 55.57582892595906,
+      "heat": 43.41390560587861,
       "language": null,
       "pricing": "API 约 $0.04/图起",
       "alternative": "OpenDesign",
@@ -323,14 +323,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 80,
-        "growth": 40,
+        "value": 78,
+        "growth": 30,
         "solo": 68,
-        "cross": 50,
+        "cross": 49,
         "innovation": 44,
         "price": 78,
         "ease": 84,
-        "total": 62
+        "total": 59
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -354,7 +354,7 @@
       "useCase": "比如：同一条产品要出海报、短视频和口播，你在一个画布里先出齐，再改成各个平台的尺寸。",
       "meta": "Web · Canva 免费/Pro · 对标多模型创作台 · 编辑精选 · 2026-12-16",
       "stars": null,
-      "heat": 60.29188044212715,
+      "heat": 47.147572557042366,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
@@ -378,14 +378,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 62,
-        "growth": 43,
-        "solo": 59,
-        "cross": 83,
+        "value": 60,
+        "growth": 33,
+        "solo": 57,
+        "cross": 80,
         "innovation": 50,
         "price": 78,
         "ease": 84,
-        "total": 62
+        "total": 59
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -409,7 +409,7 @@
       "useCase": "比如：短视频剪好了还缺一段轻快配乐，你边听边调情绪，挑一段能直接铺进成片的。",
       "meta": "iOS / Android · 各方案含月度时长 · 对标提示词作曲 · 编辑精选 · 2026-12-17",
       "stars": null,
-      "heat": 55.59264843551443,
+      "heat": 43.417103326756,
       "language": null,
       "pricing": "Suno 免费/Pro/Premier 含量",
       "alternative": "Cinetic",
@@ -433,14 +433,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 66,
-        "growth": 40,
-        "solo": 59,
+        "value": 64,
+        "growth": 30,
+        "solo": 57,
         "cross": 55,
         "innovation": 44,
         "price": 78,
         "ease": 84,
-        "total": 58
+        "total": 55
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -464,7 +464,7 @@
       "useCase": "比如：明天要给客户讲方案，你用一句话先出一版能改的演示稿，圈出要改的页，当晚就能讲。",
       "meta": "Web · 免费起步，付费约 $18/月 · 对标 Canva / Gamma · 编辑精选 · 2026-12-23",
       "stars": null,
-      "heat": 55.58429818235503,
+      "heat": 43.41551589755803,
       "language": null,
       "pricing": "免费 25 积分/天，付费方案",
       "alternative": "OpenDesign",
@@ -488,14 +488,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 78,
-        "growth": 40,
-        "solo": 71,
-        "cross": 53,
+        "value": 76,
+        "growth": 30,
+        "solo": 69,
+        "cross": 52,
         "innovation": 50,
         "price": 78,
         "ease": 84,
-        "total": 63
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -519,7 +519,7 @@
       "useCase": "比如：新品要发一条一分钟介绍，你在对话里把画面、旁白和配乐一次做完，先拿去试投。",
       "meta": "Web · Google AI Ultra 抢先体验 · 对标多镜头视频代理 · 编辑精选 · 2026-12-15",
       "stars": null,
-      "heat": 60.300428207847276,
+      "heat": 47.149169929837626,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
@@ -543,14 +543,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 78,
-        "growth": 43,
+        "value": 76,
+        "growth": 33,
         "solo": 73,
-        "cross": 86,
+        "cross": 83,
         "innovation": 44,
         "price": 78,
         "ease": 84,
-        "total": 68
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -573,7 +573,7 @@
       "useCase": "比如：你戴着手表见客户，回来后搜“下周交付”，把答应过的时间和范围找出来，避免漏记。",
       "meta": "iPhone + Apple Watch · 一次性买断 · 对标云端会议录音 · 编辑精选 · 2026-12",
       "stars": null,
-      "heat": 55.48383782660504,
+      "heat": 43.3963994457069,
       "language": null,
       "pricing": "一次性购买，AI 摘要自备密钥",
       "alternative": "anarlog",
@@ -597,14 +597,14 @@
         "PawMuse"
       ],
       "score": {
-        "value": 76,
-        "growth": 40,
+        "value": 74,
+        "growth": 30,
         "solo": 91,
         "cross": 44,
         "innovation": 50,
         "price": 78,
         "ease": 84,
-        "total": 64
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -627,7 +627,7 @@
       "useCase": "比如：你同时开着报价、素材和聊天窗口，关掉报价后其余窗口自动补位，桌面不用再手动拖。",
       "meta": "macOS 15+ · 买断约 $7.99 · 对标手动平铺工具 · 编辑精选 · 2026-12-26",
       "stars": null,
-      "heat": 55.442762017305405,
+      "heat": 43.38857339621602,
       "language": null,
       "pricing": "14 天试用，买断制",
       "alternative": "anarlog",
@@ -652,13 +652,13 @@
       ],
       "score": {
         "value": 78,
-        "growth": 40,
+        "growth": 30,
         "solo": 91,
-        "cross": 42,
+        "cross": 41,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 65
+        "total": 63
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -682,15 +682,15 @@
       "useCase": "比如：客户网站有个按钮点了没反应，你让装在自己电脑上的助手先看项目再改代码，改完自己验收。",
       "meta": "CLI / Desktop · Rust · MIT · 对标 Claude Code · 编辑精选 · 2026-12 · 重大更新",
       "stars": 237333,
-      "heat": 55.66290923765185,
+      "heat": 43.43045102347901,
       "language": "Rust",
       "pricing": "开源免费",
       "alternative": "Browser Use",
       "publishedAt": "2026-12-29T08:51:22Z",
       "collectedAt": "2026-12-29T01:00:00.000Z",
       "firstSeenAt": "2025-04-30T20:08:00.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -707,13 +707,13 @@
       ],
       "score": {
         "value": 100,
-        "growth": 40,
+        "growth": 30,
         "solo": 94,
-        "cross": 87,
+        "cross": 86,
         "innovation": 42,
         "price": 96,
         "ease": 48,
-        "total": 76
+        "total": 74
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -737,10 +737,10 @@
       "useCase": "比如：剪辑软件订阅到期了，你把拍好的素材拖进免费剪辑里，加字幕后直接导出一条能发的短视频。",
       "meta": "Web / Desktop · TypeScript / Rust · MIT · 对标 CapCut · 编辑精选 · 2026-12",
       "stars": 101291,
-      "heat": 55.63271646101697,
+      "heat": 43.424717222478755,
       "language": "TypeScript",
       "pricing": "开源免费",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2025-06-22T08:02:17.000Z",
       "collectedAt": "2026-12-29T01:00:00.000Z",
       "firstSeenAt": "2025-06-22T08:02:17.000Z",
@@ -756,19 +756,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
         "value": 100,
-        "growth": 40,
+        "growth": 30,
         "solo": 86,
-        "cross": 64,
+        "cross": 63,
         "innovation": 42,
         "price": 96,
         "ease": 84,
-        "total": 74
+        "total": 71
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -794,15 +794,15 @@
       "useCase": "比如：接了个落地页，你在自己电脑上先做原型和页面，改稿文件都留在本地，不交给别人的账号。",
       "meta": "Desktop / Web · TypeScript · Apache-2.0 · 对标闭源设计代理 · 编辑精选 · 2026-12 · 重大更新",
       "stars": 113897,
-      "heat": 75.97976581206255,
+      "heat": 79.17403062869397,
       "language": "TypeScript",
       "pricing": "TypeScript · 开源，可装在自己电脑上用",
       "alternative": "Omni Image Editor",
       "publishedAt": "2026-12-02T13:53:15Z",
-      "collectedAt": "2026-12-31T07:46:32.773Z",
+      "collectedAt": "2027-01-01T07:57:50.450Z",
       "firstSeenAt": "2026-04-28T04:25:20.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.450Z",
+      "updatedAt": "2027-01-01T07:57:50.450Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -851,7 +851,7 @@
       "useCase": "比如：课程要补一段旁白，你在自己电脑上生成人声并听写校对，录音不用先传到别人的服务器。",
       "meta": "Desktop · Python · AGPL-3.0 · 对标 ElevenLabs · 编辑精选 · 2026-12",
       "stars": 137340,
-      "heat": 55.64800823729852,
+      "heat": 43.42762161034361,
       "language": "Python",
       "pricing": "开源免费，本地运行",
       "alternative": "AI Podcast Studio Voice Studio",
@@ -871,18 +871,18 @@
       "pricingKind": "open",
       "alternatives": [
         "AI Podcast Studio Voice Studio",
-        "Cinetic",
-        "Filmora: Movie & Video Editor"
+        "Filmora: Movie & Video Editor",
+        "Cinetic"
       ],
       "score": {
         "value": 98,
-        "growth": 40,
+        "growth": 30,
         "solo": 91,
         "cross": 69,
         "innovation": 48,
         "price": 96,
         "ease": 84,
-        "total": 75
+        "total": 73
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -906,15 +906,15 @@
       "useCase": "比如：出门前断网也要改一版说明，你打开本机聊天助手，把已经在用的模型接上继续写。",
       "meta": "Self-hosted · Svelte · 对标 ChatGPT 网页版 · 编辑精选 · 2026-12 · 重大更新",
       "stars": 162390,
-      "heat": 55.65550643991296,
+      "heat": 43.42904546770294,
       "language": "Svelte",
       "pricing": "开源，可装在自己电脑上用",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-18T17:17:32Z",
       "collectedAt": "2026-12-29T01:00:00.000Z",
       "firstSeenAt": "2023-10-06T22:08:27.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -927,17 +927,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "MinerU"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 100,
-        "growth": 40,
+        "growth": 30,
         "solo": 86,
-        "cross": 84,
+        "cross": 83,
         "innovation": 42,
         "price": 96,
         "ease": 48,
-        "total": 75
+        "total": 73
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -961,15 +961,15 @@
       "useCase": "比如：下周要做一期选题，你把访谈稿和链接丢进去，先查出重复观点，再听一版讲解理清结构。",
       "meta": "Self-hosted · TypeScript · MIT · 对标 Google NotebookLM · 编辑精选 · 2026-12 · 重大更新",
       "stars": 43385,
-      "heat": 55.55852076444092,
+      "heat": 43.41061398997624,
       "language": "TypeScript",
       "pricing": "开源，可装在自己电脑上用",
       "alternative": "anarlog",
       "publishedAt": "2026-11-29T21:15:08Z",
       "collectedAt": "2026-12-29T01:00:00.000Z",
       "firstSeenAt": "2024-10-21T17:58:46.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -986,13 +986,13 @@
       ],
       "score": {
         "value": 94,
-        "growth": 40,
+        "growth": 30,
         "solo": 99,
         "cross": 59,
         "innovation": 42,
         "price": 96,
         "ease": 48,
-        "total": 71
+        "total": 69
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1016,7 +1016,7 @@
       "useCase": "比如：后台设置找不到入口，你让苹果电脑上的助手看着屏幕，告诉你下一步点哪里，资料留在本机。",
       "meta": "macOS · Swift · 对标云端 computer-use 代理 · 编辑精选 · 2026-12",
       "stars": 3286,
-      "heat": 62.48652726258746,
+      "heat": 47.69877430193375,
       "language": "Swift",
       "pricing": "Swift · 开源，可装在自己电脑上用",
       "alternative": "Dinghy Chat",
@@ -1036,18 +1036,18 @@
       "pricingKind": "open",
       "alternatives": [
         "Dinghy Chat",
-        "Open WebUI",
+        "ai-pose-gallery-zh",
         "MinerU"
       ],
       "score": {
         "value": 94,
-        "growth": 43,
+        "growth": 33,
         "solo": 81,
-        "cross": 100,
+        "cross": 98,
         "innovation": 50,
         "price": 96,
         "ease": 84,
-        "total": 78
+        "total": 76
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1070,7 +1070,7 @@
       "useCase": "比如：产品要发一条动态发布片，你用文字把镜头写清楚，先导出一版能发的片子给客户看。",
       "meta": "CLI · TypeScript · MIT · 对标动态设计外包 · 编辑精选 · 2026-12",
       "stars": 15390,
-      "heat": 62.71466218596494,
+      "heat": 47.54583846556224,
       "language": "TypeScript",
       "pricing": "开源免费",
       "alternative": "Filmora: Movie & Video Editor",
@@ -1094,14 +1094,14 @@
         "VoiceStudio"
       ],
       "score": {
-        "value": 94,
-        "growth": 43,
+        "value": 92,
+        "growth": 33,
         "solo": 91,
-        "cross": 96,
+        "cross": 89,
         "innovation": 50,
         "price": 96,
         "ease": 48,
-        "total": 77
+        "total": 74
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1124,10 +1124,10 @@
       "useCase": "比如：你有一台够强的电脑，想先做一条带声音的产品短片试效果；真要拿去卖，再另外确认授权。",
       "meta": "Self-hosted · Python · 社区许可 · 对标闭源视频模型 · 编辑精选 · 2026-12-28",
       "stars": 408,
-      "heat": 55.398768893718476,
+      "heat": 43.38018520069194,
       "language": "Python",
       "pricing": "非商用可下载，商用需授权",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-28T14:07:39.000Z",
       "collectedAt": "2026-12-29T01:00:00.000Z",
       "firstSeenAt": "2026-12-28T14:07:39.000Z",
@@ -1143,19 +1143,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
-        "value": 82,
-        "growth": 40,
+        "value": 80,
+        "growth": 30,
         "solo": 76,
-        "cross": 39,
+        "cross": 38,
         "innovation": 64,
         "price": 96,
         "ease": 48,
-        "total": 64
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1179,7 +1179,7 @@
       "useCase": "比如：和客户视频开会时，你在自己电脑上记下报价和交期，不用再拉一个会议机器人进来。",
       "meta": "Desktop · Rust · MIT · 对标 Granola · 编辑精选 · 2026-12",
       "stars": 15229,
-      "heat": 63.11764833040496,
+      "heat": 47.8695622503914,
       "language": "Rust",
       "pricing": "Rust · 开源，可装在自己电脑上用",
       "alternative": "Google Gemini",
@@ -1194,8 +1194,8 @@
       "isFree": true,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isMustSee": true,
-      "mustSeeReason": "高分高杠杆，一人公司直接提效",
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
         "Google Gemini",
@@ -1204,13 +1204,13 @@
       ],
       "score": {
         "value": 94,
-        "growth": 43,
+        "growth": 33,
         "solo": 100,
         "cross": 100,
         "innovation": 50,
         "price": 96,
         "ease": 84,
-        "total": 81
+        "total": 79
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1237,15 +1237,15 @@
       "useCase": "比如：你在地铁上接到客户要一段商品介绍，打开手机聊天助手写好，到站前就能发回去。",
       "meta": "iOS · 免费含内购 · 对标其他手机 AI 助手 · App Store · 2026-12 · 重大更新",
       "stars": null,
-      "heat": 75.3854296273584,
+      "heat": 74.43079781634621,
       "language": "苹果电脑 · 独立应用",
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
       "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.467Z",
       "firstSeenAt": "2023-05-18T00:00:00.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -1258,7 +1258,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 100,
@@ -1295,15 +1295,15 @@
       "useCase": "比如：方案写到一半要出门，你在手机上把长文接着改完，回到电脑前已经有一版能发给客户。",
       "meta": "iOS · 免费含内购 · 对标 ChatGPT · App Store · 2026-12 · 重大更新",
       "stars": null,
-      "heat": 75.36715411176354,
+      "heat": 74.4266901485899,
       "language": "Android · PRODUCTIVITY · 免费",
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
-      "publishedAt": "2026-12-31T07:46:26.618Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "publishedAt": "2027-01-01T07:57:45.215Z",
+      "collectedAt": "2027-01-01T07:57:50.466Z",
       "firstSeenAt": "2024-05-01T00:00:00.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -1316,7 +1316,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 100,
@@ -1349,7 +1349,7 @@
       "useCase": "比如：活动现场拍完素材，你在苹果手机上剪好、加字幕和配乐，当晚就能发出去。",
       "meta": "iOS · 免费含内购 · 对标 OpenCut · App Store · 2026-12",
       "stars": null,
-      "heat": 58.88489481888183,
+      "heat": 43.70681769306974,
       "language": "iOS · Photo & Video · Free",
       "pricing": "免费，含 App 内购买",
       "alternative": "Cinetic",
@@ -1370,17 +1370,17 @@
       "alternatives": [
         "Cinetic",
         "VoiceStudio",
-        "PhotoDirector: AI Photo Editor"
+        "OpenCut"
       ],
       "score": {
-        "value": 88,
-        "growth": 42,
+        "value": 86,
+        "growth": 32,
         "solo": 73,
-        "cross": 50,
+        "cross": 41,
         "innovation": 36,
         "price": 78,
         "ease": 96,
-        "total": 65
+        "total": 61
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1403,7 +1403,7 @@
       "useCase": "比如：客户还没定镜头，你在手机上用一张产品图先生成几秒展示，确认方向后再正式拍。",
       "meta": "iOS · 免费含内购 · 对标可灵网页版 · App Store · 2026-12",
       "stars": null,
-      "heat": 54.829321170677694,
+      "heat": 40.75140856930975,
       "language": "iOS",
       "pricing": "免费，含 App 内购买",
       "alternative": "Cinetic",
@@ -1427,14 +1427,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 82,
-        "growth": 40,
-        "solo": 65,
-        "cross": 43,
+        "value": 80,
+        "growth": 30,
+        "solo": 63,
+        "cross": 37,
         "innovation": 48,
         "price": 78,
         "ease": 96,
-        "total": 62
+        "total": 58
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1459,15 +1459,15 @@
       "useCase": "比如：周末市集要一张海报和一条短视频，你在手机上改好尺寸，到场前就能发到群里。",
       "meta": "iOS · 免费含内购 · 对标 Canva Dream Lab · App Store · 2026-12",
       "stars": null,
-      "heat": 74.84509684040586,
+      "heat": 74.30893356153854,
       "language": "苹果电脑 · 影音 · 免费",
       "pricing": "苹果电脑 · 影音 · 免费",
       "alternative": "OpenDesign",
       "publishedAt": "2014-01-01T00:00:00.000Z",
-      "collectedAt": "2026-12-31T07:46:32.785Z",
+      "collectedAt": "2027-01-01T07:57:50.465Z",
       "firstSeenAt": "2014-01-01T00:00:00.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.785Z",
-      "updatedAt": "2026-12-31T07:46:32.785Z",
+      "lastSeenAt": "2027-01-01T07:57:50.465Z",
+      "updatedAt": "2027-01-01T07:57:50.465Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -1486,11 +1486,11 @@
         "value": 100,
         "growth": 53,
         "solo": 73,
-        "cross": 70,
+        "cross": 83,
         "innovation": 36,
         "price": 78,
         "ease": 96,
-        "total": 73
+        "total": 75
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1516,7 +1516,7 @@
       "useCase": "比如：播客片头还是空白，你在手机上生成一段短音乐，导出后直接铺进这一期。",
       "meta": "iOS · 免费含内购 · 对标 Suno Spin · App Store · 2026-12",
       "stars": null,
-      "heat": 54.80925451014277,
+      "heat": 40.74776640890038,
       "language": "iOS",
       "pricing": "免费，含 App 内购买",
       "alternative": "Cinetic",
@@ -1540,14 +1540,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 68,
-        "growth": 40,
-        "solo": 59,
-        "cross": 40,
+        "value": 66,
+        "growth": 30,
+        "solo": 57,
+        "cross": 34,
         "innovation": 42,
         "price": 78,
         "ease": 96,
-        "total": 57
+        "total": 53
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1570,7 +1570,7 @@
       "useCase": "比如：安卓手机拍的口播背景很乱，你先抠掉背景、加上字幕，一个人在手机上做完后期。",
       "meta": "Android · 免费含内购 · 对标 OpenCut · Google Play · 2026-12",
       "stars": null,
-      "heat": 55.48249834330754,
+      "heat": 41.20619756737265,
       "language": "Android",
       "pricing": "免费，含 App 内购买",
       "alternative": "Cinetic",
@@ -1595,13 +1595,13 @@
       ],
       "score": {
         "value": 92,
-        "growth": 40,
+        "growth": 30,
         "solo": 78,
-        "cross": 52,
+        "cross": 55,
         "innovation": 36,
         "price": 78,
         "ease": 96,
-        "total": 67
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1625,10 +1625,10 @@
       "useCase": "比如：你让助手去看同行这周在聊什么新品，把有用的讨论摘回来，自己再决定要不要跟进。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 129204,
-      "heat": 59.62162918474149,
+      "heat": 44.24095902657826,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
-      "alternative": "agent-sprite-forge",
+      "alternative": "agent-wechat",
       "publishedAt": "2026-12-29T05:37:56.747Z",
       "collectedAt": "2026-12-29T07:25:44.826Z",
       "firstSeenAt": "2026-12-29T05:37:58.853Z",
@@ -1644,19 +1644,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "agent-sprite-forge",
         "agent-wechat",
+        "agent-sprite-forge",
         "Browser Use"
       ],
       "score": {
         "value": 82,
-        "growth": 43,
+        "growth": 33,
         "solo": 88,
-        "cross": 60,
+        "cross": 57,
         "innovation": 64,
         "price": 96,
         "ease": 62,
-        "total": 70
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1679,7 +1679,7 @@
       "useCase": "比如：你只想看和自己业务有关的更新，让它盯着新闻，把无关热闹滤掉，早上花十分钟扫一眼。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 22982,
-      "heat": 58.561282695402326,
+      "heat": 43.64894752481369,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -1703,14 +1703,14 @@
         "Dify"
       ],
       "score": {
-        "value": 68,
-        "growth": 42,
-        "solo": 75,
-        "cross": 48,
+        "value": 66,
+        "growth": 32,
+        "solo": 73,
+        "cross": 39,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 62
+        "total": 58
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1733,7 +1733,7 @@
       "useCase": "比如：小游戏还缺几个角色动作，你先生成一版画面素材，挑能用的再放进项目里。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 11427,
-      "heat": 58.46843181077594,
+      "heat": 43.632285442873965,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "Agent-Reach",
@@ -1758,13 +1758,13 @@
       ],
       "score": {
         "value": 82,
-        "growth": 42,
+        "growth": 32,
         "solo": 88,
-        "cross": 45,
+        "cross": 34,
         "innovation": 70,
         "price": 96,
         "ease": 62,
-        "total": 69
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1787,16 +1787,16 @@
       "summary": "把文件里的字提出来，方便整理、修改和继续使用。代码公开，想改也可以自己改。",
       "useCase": "比如：客户发来一份扫描合同，你把里面的字提出来，改成能搜索、能复制的文本再归档。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
-      "stars": 90055,
-      "heat": 99.99994517934681,
+      "stars": 90786,
+      "heat": 99.99991068246338,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-29T05:37:56.747Z",
-      "collectedAt": "2026-12-31T07:46:32.776Z",
+      "collectedAt": "2027-01-01T07:57:50.453Z",
       "firstSeenAt": "2026-12-29T05:37:58.854Z",
-      "lastSeenAt": "2026-12-31T07:46:32.776Z",
-      "updatedAt": "2026-12-31T07:46:32.776Z",
+      "lastSeenAt": "2027-01-01T07:57:50.453Z",
+      "updatedAt": "2027-01-01T07:57:50.453Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -1809,7 +1809,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 78,
@@ -1842,7 +1842,7 @@
       "useCase": "比如：新做的手机页在自己屏幕上正常，你同时打开多台真手机，检查按钮会不会被挡住。",
       "meta": "TypeScript · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 2810,
-      "heat": 57.77730987553117,
+      "heat": 43.18747112400948,
       "language": "TypeScript",
       "pricing": "TypeScript · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -1866,14 +1866,14 @@
         "Dify"
       ],
       "score": {
-        "value": 76,
-        "growth": 42,
-        "solo": 83,
-        "cross": 31,
+        "value": 74,
+        "growth": 32,
+        "solo": 81,
+        "cross": 26,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 63
+        "total": 59
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1896,7 +1896,7 @@
       "useCase": "比如：每周都要发一条职业动态，你把这件事交给现成技能包，自己只负责改最后一版再发出。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 9123,
-      "heat": 58.32242508334608,
+      "heat": 43.60603185917418,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -1921,13 +1921,13 @@
       ],
       "score": {
         "value": 82,
-        "growth": 42,
+        "growth": 32,
         "solo": 83,
-        "cross": 39,
+        "cross": 31,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 66
+        "total": 63
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -1950,7 +1950,7 @@
       "useCase": "比如：客户在聊天软件里追问进度，你让助手先整理未回消息，自己只处理需要拍板的几条。",
       "meta": "Rust · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 4392,
-      "heat": 59.44308632765303,
+      "heat": 44.442725175494225,
       "language": "Rust",
       "pricing": "Rust · 开源，可装在自己电脑上用",
       "alternative": "Agent-Reach",
@@ -1975,13 +1975,13 @@
       ],
       "score": {
         "value": 82,
-        "growth": 43,
+        "growth": 33,
         "solo": 88,
-        "cross": 51,
+        "cross": 55,
         "innovation": 64,
         "price": 96,
         "ease": 62,
-        "total": 69
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2004,7 +2004,7 @@
       "useCase": "比如：要对接一个没写清楚的接口，你先摸清它实际怎么调用，再接到自己的小工具里。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 14876,
-      "heat": 58.259811189851185,
+      "heat": 43.594753403467465,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -2028,14 +2028,14 @@
         "Dify"
       ],
       "score": {
-        "value": 68,
-        "growth": 42,
-        "solo": 75,
-        "cross": 34,
+        "value": 66,
+        "growth": 32,
+        "solo": 73,
+        "cross": 29,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2058,7 +2058,7 @@
       "useCase": "比如：落地页切换太生硬，你加上现成的过渡效果，一个人也能在发出去前把观感改顺。",
       "meta": "HTML · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 8619,
-      "heat": 58.805737409123665,
+      "heat": 44.0949120490101,
       "language": "HTML",
       "pricing": "HTML · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -2083,13 +2083,13 @@
       ],
       "score": {
         "value": 82,
-        "growth": 43,
+        "growth": 33,
         "solo": 83,
-        "cross": 37,
+        "cross": 44,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 66
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2112,7 +2112,7 @@
       "useCase": "比如：落地页看起来廉价，你按这篇短讲解改字号、间距和对比，改完自己用手机再看一遍。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Hacker News · 2026-12-29",
       "stars": null,
-      "heat": 59.694852633995396,
+      "heat": 46.60705019478142,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "OpenDesign",
@@ -2136,14 +2136,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 68,
-        "growth": 43,
-        "solo": 59,
-        "cross": 53,
+        "value": 66,
+        "growth": 33,
+        "solo": 57,
+        "cross": 56,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2167,7 +2167,7 @@
       "useCase": "比如：编辑器里卡着一个报错，你让里面的写代码助手先改，自己跑一遍确认页面恢复。",
       "meta": "开源，可免费拿走使用 · Hacker News · 2026-12-29",
       "stars": null,
-      "heat": 60.02305172615208,
+      "heat": 46.86962573793511,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Agent-Reach",
@@ -2187,18 +2187,18 @@
       "pricingKind": "open",
       "alternatives": [
         "Agent-Reach",
-        "agent-sprite-forge",
-        "agent-wechat"
+        "agent-wechat",
+        "agent-sprite-forge"
       ],
       "score": {
         "value": 90,
-        "growth": 43,
+        "growth": 33,
         "solo": 98,
-        "cross": 78,
+        "cross": 73,
         "innovation": 64,
         "price": 96,
         "ease": 84,
-        "total": 78
+        "total": 75
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2222,7 +2222,7 @@
       "useCase": "比如：助手要改线上价格前，先停下来等你点头，避免它自己把不该发的内容发出去。",
       "meta": "开源，可免费拿走使用 · Hacker News · 2026-12-29",
       "stars": null,
-      "heat": 60.02305172615208,
+      "heat": 46.86962573793511,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Agent-Reach",
@@ -2242,18 +2242,18 @@
       "pricingKind": "open",
       "alternatives": [
         "Agent-Reach",
-        "agent-sprite-forge",
-        "agent-wechat"
+        "agent-wechat",
+        "agent-sprite-forge"
       ],
       "score": {
         "value": 86,
-        "growth": 43,
+        "growth": 33,
         "solo": 88,
-        "cross": 78,
+        "cross": 73,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 75
+        "total": 72
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2276,7 +2276,7 @@
       "useCase": "比如：素材库里有几百张图，你按“白底产品侧面”去找，直接挑出能放进详情页的那张。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 59.694852633995396,
+      "heat": 46.60705016672058,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -2297,17 +2297,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 54,
-        "growth": 43,
-        "solo": 58,
-        "cross": 87,
+        "value": 52,
+        "growth": 33,
+        "solo": 56,
+        "cross": 83,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 61
+        "total": 58
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2330,7 +2330,7 @@
       "useCase": "比如：定价想不清楚，你在白板上把成本和客户顾虑摊开，它带着你问，不直接替你定价格。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.92957525698875,
+      "heat": 45.994848201069786,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "Skyfall",
@@ -2351,17 +2351,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 62,
-        "growth": 42,
-        "solo": 53,
-        "cross": 71,
+        "value": 60,
+        "growth": 32,
+        "solo": 51,
+        "cross": 67,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2384,7 +2384,7 @@
       "useCase": "比如：你要把一门课整理成小册子，先让它起草目录和章节，自己改完例子再拿去卖。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.92957525698875,
+      "heat": 45.994848201069786,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "OpenDesign",
@@ -2408,14 +2408,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 46,
-        "growth": 42,
-        "solo": 41,
-        "cross": 71,
+        "value": 44,
+        "growth": 32,
+        "solo": 39,
+        "cross": 67,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 54
+        "total": 51
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2438,7 +2438,7 @@
       "useCase": "比如：你想自己接一个小功能，先按这套材料从基础做一遍，弄懂后再改自己的项目。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.92957525698875,
+      "heat": 45.994848201069786,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "Skyfall",
@@ -2459,17 +2459,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 54,
-        "growth": 42,
-        "solo": 53,
-        "cross": 71,
+        "value": 52,
+        "growth": 32,
+        "solo": 51,
+        "cross": 67,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 58
+        "total": 54
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2492,7 +2492,7 @@
       "useCase": "比如：一条口播还缺画面和声音，你先做出一版能发布的短内容，看完再决定要不要重做。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 59.09146601817499,
+      "heat": 46.12434986092674,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "Cinetic",
@@ -2516,14 +2516,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 46,
-        "growth": 42,
-        "solo": 50,
+        "value": 44,
+        "growth": 32,
+        "solo": 48,
         "cross": 77,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 56
+        "total": 53
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2546,7 +2546,7 @@
       "useCase": "比如：网站项目和课程项目各有进度，你让两边互相同步今天改了什么，不用自己来回复制。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.87887999089658,
+      "heat": 45.98533866447799,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "Skyfall",
@@ -2567,17 +2567,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 60,
-        "growth": 42,
-        "solo": 59,
-        "cross": 65,
+        "value": 58,
+        "growth": 32,
+        "solo": 57,
+        "cross": 61,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 59
+        "total": 56
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2601,7 +2601,7 @@
       "useCase": "比如：苹果手机上录完客户电话，你事后打开要点，把答应的交付日期补进待办。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 59.658400684361396,
+      "heat": 46.60023075450395,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "anarlog",
@@ -2625,14 +2625,14 @@
         "PawMuse"
       ],
       "score": {
-        "value": 54,
-        "growth": 43,
-        "solo": 76,
-        "cross": 84,
+        "value": 52,
+        "growth": 33,
+        "solo": 74,
+        "cross": 80,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 63
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2656,7 +2656,7 @@
       "useCase": "比如：你把今天要推进的几件事分到不同车道，先做能收款的那条，做完再挪到下一栏。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.984418059547046,
+      "heat": 46.104271094349855,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "Skyfall",
@@ -2677,17 +2677,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 66,
-        "growth": 42,
-        "solo": 65,
-        "cross": 62,
+        "value": 64,
+        "growth": 32,
+        "solo": 63,
+        "cross": 74,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 62
+        "total": 61
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2710,7 +2710,7 @@
       "useCase": "比如：产品视频需要一个稳定的旁白声音，你打出要说的话，生成后直接配进成片。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.45818162345773,
+      "heat": 45.90611103255502,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "VoiceStudio",
@@ -2734,14 +2734,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 46,
-        "growth": 42,
-        "solo": 45,
+        "value": 44,
+        "growth": 32,
+        "solo": 43,
         "cross": 58,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 53
+        "total": 50
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2765,7 +2765,7 @@
       "useCase": "比如：小功能改到一半卡住，你让它接着改代码，自己打开页面看按钮是否已经能用。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 57.07982269834391,
+      "heat": 45.64254872019746,
       "language": null,
       "pricing": "闭源产品，通常提供免费试用或订阅",
       "alternative": "Browser Use",
@@ -2789,14 +2789,14 @@
         "Dify"
       ],
       "score": {
-        "value": 48,
-        "growth": 42,
-        "solo": 56,
-        "cross": 38,
+        "value": 46,
+        "growth": 32,
+        "solo": 54,
+        "cross": 39,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 52
+        "total": 49
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2819,7 +2819,7 @@
       "useCase": "比如：周边还没打样，你先做出立体造型给客户看比例，确认后再找人做实物。",
       "meta": "开源，可免费拿走使用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 60.023051922783225,
+      "heat": 46.869625871788585,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Browser Use",
@@ -2843,14 +2843,14 @@
         "Dify"
       ],
       "score": {
-        "value": 70,
-        "growth": 43,
-        "solo": 78,
-        "cross": 92,
+        "value": 68,
+        "growth": 33,
+        "solo": 76,
+        "cross": 91,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 71
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2873,7 +2873,7 @@
       "useCase": "比如：苹果手机上突然要改一段介绍，你用聊天把要求说清楚，改完直接复制到要发的地方。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 58.92957565867037,
+      "heat": 43.71478314831882,
       "language": "iOS · Productivity · Free",
       "pricing": "iOS · Productivity · Free",
       "alternative": "Cinetic",
@@ -2897,14 +2897,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 78,
-        "growth": 42,
+        "value": 76,
+        "growth": 32,
         "solo": 62,
-        "cross": 59,
+        "cross": 47,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 64
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -2929,15 +2929,15 @@
       "useCase": "比如：路上看到一条行业消息，你在苹果手机上马上问清楚来龙去脉，再决定要不要跟进写一篇。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": "Android · PRODUCTIVITY · 免费",
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
       "publishedAt": "2025-01-08T08:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.466Z",
       "firstSeenAt": "2026-12-29T05:37:58.856Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.466Z",
+      "updatedAt": "2027-01-01T07:57:50.466Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -2950,7 +2950,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 92,
@@ -2983,7 +2983,7 @@
       "useCase": "比如：客户问一个你不确定的规定，你在手机上搜，并点开出处核对，确认后再回复。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 58.88489501962585,
+      "heat": 43.706817845750486,
       "language": "iOS · Productivity · Free",
       "pricing": "iOS · Productivity · Free",
       "alternative": "agentic-awesome-skills",
@@ -3008,13 +3008,13 @@
       ],
       "score": {
         "value": 76,
-        "growth": 42,
+        "growth": 32,
         "solo": 62,
-        "cross": 53,
+        "cross": 44,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 62
+        "total": 59
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3037,7 +3037,7 @@
       "useCase": "比如：排队时突然想到一个报价注意点，你在安卓手机上随手记下，回去再补进正式清单。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 59.00370063428374,
+      "heat": 44.08849812484202,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "anarlog",
@@ -3062,13 +3062,13 @@
       ],
       "score": {
         "value": 66,
-        "growth": 42,
+        "growth": 32,
         "solo": 75,
-        "cross": 88,
+        "cross": 79,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 67
+        "total": 64
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3091,7 +3091,7 @@
       "useCase": "比如：安卓手机拍的头像偏暗，你调亮并裁好，改完直接用作新的介绍图。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 58.991009364231836,
+      "heat": 44.08622048591025,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "OpenDesign",
@@ -3116,13 +3116,13 @@
       ],
       "score": {
         "value": 92,
-        "growth": 42,
+        "growth": 32,
         "solo": 67,
-        "cross": 80,
+        "cross": 71,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 71
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3146,7 +3146,7 @@
       "useCase": "比如：见客户时用安卓手机记下对方关心的三点，晚上打开笔记，按这三点改方案。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 58.991009565692295,
+      "heat": 44.086220639965504,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "anarlog",
@@ -3170,14 +3170,14 @@
         "PawMuse"
       ],
       "score": {
-        "value": 62,
-        "growth": 42,
+        "value": 60,
+        "growth": 32,
         "solo": 75,
-        "cross": 84,
+        "cross": 75,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 66
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3200,7 +3200,7 @@
       "useCase": "比如：安卓手机里的商品图要统一色调，你逐张修好，再放进同一条上新内容。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 58.97802583696616,
+      "heat": 44.08389001350207,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "OpenDesign",
@@ -3225,13 +3225,13 @@
       ],
       "score": {
         "value": 92,
-        "growth": 42,
+        "growth": 32,
         "solo": 67,
-        "cross": 68,
+        "cross": 63,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 69
+        "total": 67
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3255,7 +3255,7 @@
       "useCase": "比如：安卓手机上要先给文章配一张图，你打一句话出几张，挑一张再发布。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 58.97802583696616,
+      "heat": 44.08389001350207,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "Skyfall",
@@ -3276,17 +3276,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 80,
-        "growth": 42,
+        "growth": 32,
         "solo": 67,
-        "cross": 68,
+        "cross": 63,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 66
+        "total": 64
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3309,7 +3309,7 @@
       "useCase": "比如：采购和待办混在一起，你在安卓手机上分成两张清单，做完一项就勾掉。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 58.97802583696616,
+      "heat": 44.08389001350207,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "anarlog",
@@ -3333,14 +3333,14 @@
         "Open Notebook"
       ],
       "score": {
-        "value": 62,
-        "growth": 42,
+        "value": 60,
+        "growth": 32,
         "solo": 75,
-        "cross": 68,
+        "cross": 63,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 63
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3362,16 +3362,16 @@
       "summary": "你说话或下指令，它就能看屏幕并帮你操作电脑。代码公开，想改也可以自己改。",
       "useCase": "比如：后台要重复点同一串按钮，你下指令让它看着屏幕操作，自己去核对结果对不对。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
-      "stars": 47935,
-      "heat": 94.11150483448245,
+      "stars": 48415,
+      "heat": 93.66179074276866,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-15T00:03:35Z",
-      "collectedAt": "2026-12-31T07:46:32.775Z",
+      "collectedAt": "2027-01-01T07:57:50.452Z",
       "firstSeenAt": "2026-12-29T05:40:57.058Z",
-      "lastSeenAt": "2026-12-31T07:46:32.775Z",
-      "updatedAt": "2026-12-31T07:46:32.775Z",
+      "lastSeenAt": "2027-01-01T07:57:50.452Z",
+      "updatedAt": "2027-01-01T07:57:50.452Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -3384,19 +3384,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 78,
-        "growth": 47,
+        "growth": 46,
         "solo": 75,
-        "cross": 93,
+        "cross": 94,
         "innovation": 58,
         "price": 96,
         "ease": 62,
         "total": 73
       },
-      "growthVelocity": -0.19386918492552097,
+      "growthVelocity": -0.2082182190478771,
       "growthBasis": "delta",
       "tags": [
         "AI 编程"
@@ -3417,10 +3417,10 @@
       "useCase": "比如：课程封面需要一个固定形象，你先捏好脸和衣服，导出后再放进海报里反复用。",
       "meta": "JavaScript · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 8632,
-      "heat": 57.53676482969043,
+      "heat": 43.14399611565992,
       "language": "JavaScript",
       "pricing": "JavaScript · 开源，可装在自己电脑上用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-15T16:09:30Z",
       "collectedAt": "2026-12-29T05:42:37.844Z",
       "firstSeenAt": "2026-12-29T05:40:57.059Z",
@@ -3436,19 +3436,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
-        "value": 62,
-        "growth": 42,
-        "solo": 62,
-        "cross": 25,
+        "value": 60,
+        "growth": 32,
+        "solo": 60,
+        "cross": 23,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 55
+        "total": 52
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3471,7 +3471,7 @@
       "useCase": "比如：写稿、改图、查资料分别用不同助手，你把它们收进同一个工作台，少来回切换。",
       "meta": "Go · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 7802,
-      "heat": 57.502835619829504,
+      "heat": 43.13784953343359,
       "language": "Go",
       "pricing": "Go · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -3492,17 +3492,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 78,
-        "growth": 42,
+        "value": 76,
+        "growth": 32,
         "solo": 75,
-        "cross": 22,
+        "cross": 18,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 61
+        "total": 58
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3526,7 +3526,7 @@
       "useCase": "比如：你先打开它看它实际能帮上哪一类活，确认能省时间，再决定要不要放进日常流程。",
       "meta": "TypeScript · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 7334,
-      "heat": 59.16835648349372,
+      "heat": 44.34039588546024,
       "language": "TypeScript",
       "pricing": "TypeScript · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -3547,17 +3547,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 82,
-        "growth": 43,
+        "value": 80,
+        "growth": 33,
         "solo": 75,
-        "cross": 42,
+        "cross": 49,
         "innovation": 64,
         "price": 96,
         "ease": 62,
-        "total": 66
+        "total": 64
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3579,16 +3579,16 @@
       "summary": "装在自己电脑上用的聊天助手，资料可以留在自己这边。代码公开，想改也可以自己改。",
       "useCase": "比如：客户资料不想传到网上，你在自己电脑上开聊天助手改方案，文件留在本机。",
       "meta": "Rust · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
-      "stars": 7381,
-      "heat": 77.77525831791793,
+      "stars": 7497,
+      "heat": 77.46748942839673,
       "language": "Rust",
       "pricing": "Rust · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-15T09:45:49Z",
-      "collectedAt": "2026-12-31T07:46:32.775Z",
+      "collectedAt": "2027-01-01T07:57:50.451Z",
       "firstSeenAt": "2026-12-29T05:40:57.059Z",
-      "lastSeenAt": "2026-12-31T07:46:32.775Z",
-      "updatedAt": "2026-12-31T07:46:32.775Z",
+      "lastSeenAt": "2027-01-01T07:57:50.451Z",
+      "updatedAt": "2027-01-01T07:57:50.451Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -3601,19 +3601,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 78,
         "growth": 37,
         "solo": 75,
-        "cross": 84,
+        "cross": 82,
         "innovation": 58,
         "price": 96,
         "ease": 62,
         "total": 69
       },
-      "growthVelocity": -0.7018568564400323,
+      "growthVelocity": -0.7089050706528545,
       "growthBasis": "delta",
       "tags": [
         "AI 编程"
@@ -3634,7 +3634,7 @@
       "useCase": "比如：助手做出来的页面又挤又乱，你让这套技能按更好读的方式改一版，再自己看手机效果。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 175067,
-      "heat": 58.92957485530714,
+      "heat": 43.71478253754842,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
@@ -3658,14 +3658,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 70,
-        "growth": 42,
-        "solo": 65,
-        "cross": 57,
+        "value": 68,
+        "growth": 32,
+        "solo": 63,
+        "cross": 47,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 63
+        "total": 58
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3689,7 +3689,7 @@
       "useCase": "比如：每周重复的整理、改名、归档，你挑一套现成技能交给助手，自己只抽查结果。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 55835,
-      "heat": 59.367176175937836,
+      "heat": 44.195623229592705,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "ChatBox - AI Agent & Chatbot",
@@ -3714,13 +3714,13 @@
       ],
       "score": {
         "value": 82,
-        "growth": 43,
+        "growth": 33,
         "solo": 75,
-        "cross": 54,
+        "cross": 52,
         "innovation": 64,
         "price": 96,
         "ease": 62,
-        "total": 68
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3742,16 +3742,16 @@
       "summary": "用文字或图片生成短视频，适合先试镜头再决定要不要继续做。打开网页就能先试用。",
       "useCase": "比如：产品图已经有了，你先生成几秒转动展示，确认镜头能用，再决定要不要正式拍。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
-      "stars": 4121,
-      "heat": 99.99994517934681,
+      "stars": 4129,
+      "heat": 99.99991068246338,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "Wan 2.2 14B Image To Video Lightning",
       "publishedAt": "2025-07-30T19:03:28.000Z",
-      "collectedAt": "2026-12-31T07:46:32.782Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
       "firstSeenAt": "2026-12-29T06:18:36.978Z",
-      "lastSeenAt": "2026-12-31T07:46:32.782Z",
-      "updatedAt": "2026-12-31T07:46:32.782Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -3763,8 +3763,8 @@
       "pricingKind": "open",
       "alternatives": [
         "Wan 2.2 14B Image To Video Lightning",
-        "Cinetic",
-        "Filmora: Movie & Video Editor"
+        "Filmora: Movie & Video Editor",
+        "Cinetic"
       ],
       "score": {
         "value": 68,
@@ -3798,7 +3798,7 @@
       "useCase": "比如：你想弄懂小模型怎么练，先按这本手册走一遍，再判断自己的业务用不用得上。",
       "meta": "docker · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 3611,
-      "heat": 58.884531755244005,
+      "heat": 43.706753411253494,
       "language": "docker",
       "pricing": "docker · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -3819,17 +3819,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 82,
-        "growth": 42,
+        "value": 80,
+        "growth": 32,
         "solo": 75,
         "cross": 53,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 67
+        "total": 64
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3851,16 +3851,16 @@
       "summary": "修图。修照片用的，调亮、裁剪、加效果，改完就能发。打开网页就能先试用。",
       "useCase": "比如：商品图偏暗，你在网页上调亮并裁成方图，改完直接放进详情页。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
-      "stars": 3093,
-      "heat": 96.55364121794894,
+      "stars": 3102,
+      "heat": 96.56600912424602,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
       "publishedAt": "2025-12-13T03:04:18.000Z",
-      "collectedAt": "2026-12-31T07:46:32.781Z",
+      "collectedAt": "2027-01-01T07:57:50.460Z",
       "firstSeenAt": "2026-12-29T06:18:36.978Z",
-      "lastSeenAt": "2026-12-31T07:46:32.781Z",
-      "updatedAt": "2026-12-31T07:46:32.781Z",
+      "lastSeenAt": "2027-01-01T07:57:50.460Z",
+      "updatedAt": "2027-01-01T07:57:50.460Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -3885,7 +3885,7 @@
         "ease": 62,
         "total": 78
       },
-      "growthVelocity": -0.11203030139871935,
+      "growthVelocity": -0.11086352287260698,
       "growthBasis": "delta",
       "tags": [
         "生图设计",
@@ -3908,7 +3908,7 @@
       "useCase": "比如：封面需要换一个出镜样子，你先试一张看是否自然，不满意就不用进成片。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 1603,
-      "heat": 58.74277106032712,
+      "heat": 43.77557835186582,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
@@ -3932,14 +3932,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 80,
-        "growth": 42,
-        "solo": 71,
-        "cross": 49,
+        "value": 78,
+        "growth": 32,
+        "solo": 69,
+        "cross": 50,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 65
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -3964,16 +3964,16 @@
       "summary": "这是一张公开跑分榜，用来比较不同模型或做法谁更会干活，本身不是某一个模型。打开网页就能先试用。",
       "useCase": "比如：你想在自己电脑上跑模型，先看这张榜谁更适合本地，再下载来试写一段说明。",
       "meta": "static · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
-      "stars": 1676,
-      "heat": 89.19598822763155,
+      "stars": 1744,
+      "heat": 89.65258063557516,
       "language": "static",
       "pricing": "static · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-14T08:32:15.000Z",
-      "collectedAt": "2026-12-31T07:46:32.782Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
       "firstSeenAt": "2026-12-29T06:18:36.978Z",
-      "lastSeenAt": "2026-12-31T07:46:32.782Z",
-      "updatedAt": "2026-12-31T07:46:32.782Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -3986,19 +3986,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 86,
         "growth": 44,
         "solo": 75,
-        "cross": 87,
+        "cross": 88,
         "innovation": 58,
         "price": 96,
         "ease": 62,
         "total": 73
       },
-      "growthVelocity": -0.34331330704636437,
+      "growthVelocity": -0.3264306013508205,
       "growthBasis": "delta",
       "tags": [
         "模型跑分",
@@ -4020,7 +4020,7 @@
       "useCase": "比如：几个助手方案都说自己强，你先看这张榜比的是哪类活，再挑一个接到自己的流程里。",
       "meta": "docker · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 1191,
-      "heat": 85.09495648967304,
+      "heat": 76.48493265231019,
       "language": "docker",
       "pricing": "docker · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -4041,20 +4041,20 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 82,
-        "growth": 47,
+        "growth": 53,
         "solo": 75,
-        "cross": 82,
+        "cross": 58,
         "innovation": 64,
         "price": 96,
         "ease": 62,
-        "total": 73
+        "total": 70
       },
-      "growthVelocity": -0.1891126263381026,
-      "growthBasis": "delta",
+      "growthVelocity": 0,
+      "growthBasis": "recency",
       "tags": [
         "模型跑分",
         "网页制作"
@@ -4075,7 +4075,7 @@
       "useCase": "比如：文章缺一张封面，你先出一版图，挑能配标题的那张，再拿去发。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 773,
-      "heat": 58.433781543248145,
+      "heat": 43.72007907011474,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
@@ -4099,14 +4099,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 90,
-        "growth": 42,
+        "value": 88,
+        "growth": 32,
         "solo": 75,
-        "cross": 46,
+        "cross": 43,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 68
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4131,10 +4131,10 @@
       "useCase": "比如：一条内容还停在文字阶段，你先做成能看的短片，发给自己看完再决定发不发。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 616,
-      "heat": 58.329206873635606,
+      "heat": 43.701230476160625,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-11-09T04:59:51.000Z",
       "collectedAt": "2026-12-29T06:42:03.163Z",
       "firstSeenAt": "2026-12-29T06:18:36.978Z",
@@ -4150,19 +4150,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
-        "value": 72,
-        "growth": 42,
-        "solo": 72,
-        "cross": 42,
+        "value": 70,
+        "growth": 32,
+        "solo": 70,
+        "cross": 40,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 62
+        "total": 59
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4185,7 +4185,7 @@
       "useCase": "比如：海报主视觉还没拍，你先用一句话出几张图，挑一张再拿去排版。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 592,
-      "heat": 58.149909625891326,
+      "heat": 43.574929245836834,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
@@ -4209,14 +4209,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 80,
-        "growth": 42,
-        "solo": 71,
-        "cross": 39,
+        "value": 78,
+        "growth": 32,
+        "solo": 69,
+        "cross": 37,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 63
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4241,7 +4241,7 @@
       "useCase": "比如：同一句提示要试另一种出图味道，你换这个入口再出几张，和上一版并排挑选。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 494,
-      "heat": 58.06282170021362,
+      "heat": 43.55919331977704,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
@@ -4265,14 +4265,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 86,
-        "growth": 42,
+        "value": 84,
+        "growth": 32,
         "solo": 75,
-        "cross": 36,
+        "cross": 31,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 65
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4297,7 +4297,7 @@
       "useCase": "比如：短视频风格要固定，你先调好一套设置并记住，下次同类片子直接套用再微调。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 364,
-      "heat": 58.06885976625429,
+      "heat": 43.6541606809817,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -4318,17 +4318,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 86,
-        "growth": 42,
+        "growth": 32,
         "solo": 75,
-        "cross": 32,
+        "cross": 34,
         "innovation": 70,
         "price": 96,
         "ease": 62,
-        "total": 66
+        "total": 64
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4352,10 +4352,10 @@
       "useCase": "比如：教程视频缺一段不抢人声的背景乐，你说出想要的感觉，生成后先铺三十秒试听。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 167,
-      "heat": 57.46822856273204,
+      "heat": 43.45113218750691,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-09T08:54:07.000Z",
       "collectedAt": "2026-12-29T06:28:38.148Z",
       "firstSeenAt": "2026-12-29T06:18:36.979Z",
@@ -4371,19 +4371,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
-        "value": 74,
-        "growth": 42,
-        "solo": 69,
-        "cross": 25,
+        "value": 72,
+        "growth": 32,
+        "solo": 67,
+        "cross": 24,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4407,7 +4407,7 @@
       "useCase": "比如：客户发来的文档要在浏览器里改一处金额，你本地改完导出，文件不用先上传到别人那里。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 59.2129487518719,
+      "heat": 43.930227038259986,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -4428,17 +4428,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 84,
-        "growth": 42,
+        "value": 82,
+        "growth": 32,
         "solo": 80,
-        "cross": 79,
+        "cross": 48,
         "innovation": 64,
         "price": 96,
         "ease": 84,
-        "total": 73
+        "total": 66
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4461,7 +4461,7 @@
       "useCase": "比如：你要找能自己装的开源工具，先在这些目录里按用途翻，再订阅更新，避免点进失效链接。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 59.31540628178507,
+      "heat": 44.22897832457667,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -4482,17 +4482,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 84,
-        "growth": 43,
+        "value": 82,
+        "growth": 33,
         "solo": 80,
-        "cross": 77,
+        "cross": 50,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 73
+        "total": 66
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4515,7 +4515,7 @@
       "useCase": "比如：中文落地页标点和换行看着别扭，你让它按中文排版要求先查出问题，再自己改。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 60.02305349583232,
+      "heat": 44.54619710097895,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "agentic-awesome-skills",
@@ -4540,13 +4540,13 @@
       ],
       "score": {
         "value": 90,
-        "growth": 43,
+        "growth": 33,
         "solo": 85,
-        "cross": 86,
+        "cross": 55,
         "innovation": 64,
         "price": 96,
         "ease": 84,
-        "total": 77
+        "total": 70
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4570,7 +4570,7 @@
       "useCase": "比如：线下活动要临时举一块字，你在苹果手机上改好内容，举起来就能拍进花絮。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 57.308451640081145,
+      "heat": 43.421907038656265,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -4591,17 +4591,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 70,
-        "growth": 42,
+        "value": 68,
+        "growth": 32,
         "solo": 67,
-        "cross": 56,
+        "cross": 43,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 62
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4624,7 +4624,7 @@
       "useCase": "比如：接口账单突然变贵，你花二十秒测一下中间有没有多塞内容、缓存是不是真的，再决定续不续。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 60.02305349583232,
+      "heat": 44.54619710097895,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -4645,17 +4645,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 86,
-        "growth": 43,
+        "growth": 33,
         "solo": 80,
-        "cross": 86,
+        "cross": 55,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 75
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4679,15 +4679,15 @@
       "useCase": "比如：每月模型账单要续费前，你先比一比谁更聪明、更快、更便宜，再决定日常写稿用哪一个。",
       "meta": "网页 · 免费查看 · 编辑精选 · 2026-12-29",
       "stars": null,
-      "heat": 76.19915895150162,
+      "heat": 79.22590880781667,
       "language": "Google",
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-29T06:30:00.000Z",
-      "collectedAt": "2026-12-31T07:46:32.783Z",
+      "collectedAt": "2027-01-01T07:57:50.463Z",
       "firstSeenAt": "2026-12-29T06:30:00.000Z",
-      "lastSeenAt": "2026-12-31T07:46:32.783Z",
-      "updatedAt": "2026-12-31T07:46:32.783Z",
+      "lastSeenAt": "2027-01-01T07:57:50.463Z",
+      "updatedAt": "2027-01-01T07:57:50.463Z",
       "curated": true,
       "dataOrigin": "seed",
       "isSeed": true,
@@ -4700,7 +4700,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 90,
@@ -4735,7 +4735,7 @@
       "useCase": "比如：设计软件又要涨价，你输入现在用的名字，先找出能替代的免费或开源选择，再决定换不换。",
       "meta": "网页 · 免费查看 · 编辑精选 · 2026-12-29",
       "stars": null,
-      "heat": 59.55218580907557,
+      "heat": 46.54500402965206,
       "language": null,
       "pricing": "免费查看",
       "alternative": "anarlog",
@@ -4760,13 +4760,13 @@
       ],
       "score": {
         "value": 90,
-        "growth": 42,
+        "growth": 32,
         "solo": 96,
-        "cross": 78,
+        "cross": 77,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 75
+        "total": 73
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4789,7 +4789,7 @@
       "useCase": "比如：客户发来的文档要改两处日期，你直接在浏览器里改，不用先转成别的格式。",
       "meta": "Rust · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 1370,
-      "heat": 57.53604017499083,
+      "heat": 43.55717773435391,
       "language": "Rust",
       "pricing": "Rust · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -4813,14 +4813,14 @@
         "Dify"
       ],
       "score": {
-        "value": 72,
-        "growth": 42,
-        "solo": 75,
-        "cross": 19,
+        "value": 70,
+        "growth": 32,
+        "solo": 73,
+        "cross": 21,
         "innovation": 64,
         "price": 96,
         "ease": 62,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4843,7 +4843,7 @@
       "useCase": "比如：应用要换一套图标，你先出几版小图，挑一个放进页面，不用整套视觉重做。",
       "meta": "Python · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 1185,
-      "heat": 57.47107220042102,
+      "heat": 43.54529214931117,
       "language": "Python",
       "pricing": "Python · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
@@ -4867,14 +4867,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 76,
-        "growth": 42,
-        "solo": 71,
-        "cross": 16,
+        "value": 74,
+        "growth": 32,
+        "solo": 69,
+        "cross": 15,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 59
+        "total": 56
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4898,7 +4898,7 @@
       "useCase": "比如：一个人要同时写介绍、排发布和看反馈，你用它把这几步串起来，先发出一版再改。",
       "meta": "开源，可免费拿走使用 · Hacker News · 2026-12-29",
       "stars": null,
-      "heat": 59.931873382741806,
+      "heat": 46.7966766162557,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Browser Use",
@@ -4922,14 +4922,14 @@
         "Dify"
       ],
       "score": {
-        "value": 74,
-        "growth": 43,
-        "solo": 87,
+        "value": 72,
+        "growth": 33,
+        "solo": 85,
         "cross": 63,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 69
+        "total": 66
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -4952,7 +4952,7 @@
       "useCase": "比如：你先拿自己的一个真实小任务试它，看结果能不能直接用，再决定要不要留下。",
       "meta": "开源，可免费拿走使用 · Hacker News · 2026-12-29",
       "stars": null,
-      "heat": 54.72008554133587,
+      "heat": 45.63630287473973,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -4973,17 +4973,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 84,
-        "growth": 43,
+        "value": 82,
+        "growth": 33,
         "solo": 80,
-        "cross": 40,
+        "cross": 49,
         "innovation": 64,
         "price": 96,
         "ease": 84,
-        "total": 68
+        "total": 67
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5006,7 +5006,7 @@
       "useCase": "比如：页面结构已经想好，你把重复的搭页面步骤交给这套技能，自己只改文案和图片。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.0605439660959,
+      "heat": 46.29720584144655,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -5027,17 +5027,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 64,
-        "growth": 43,
-        "solo": 63,
+        "value": 62,
+        "growth": 33,
+        "solo": 61,
         "cross": 53,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 59
+        "total": 56
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5060,10 +5060,10 @@
       "useCase": "比如：你先用它处理一件今天就要交的小事，看结果能不能直接发出去，再决定留不留。",
       "meta": "开源，可免费拿走使用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 59.82831110332672,
+      "heat": 46.77730677929312,
       "language": null,
       "pricing": "开源，可免费拿走使用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-24T13:16:34-08:00",
       "collectedAt": "2026-12-29T07:51:08.743Z",
       "firstSeenAt": "2026-12-29T06:39:30.785Z",
@@ -5079,19 +5079,19 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
-        "value": 64,
-        "growth": 43,
-        "solo": 69,
-        "cross": 81,
+        "value": 62,
+        "growth": 33,
+        "solo": 67,
+        "cross": 86,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 67
+        "total": 65
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5114,7 +5114,7 @@
       "useCase": "比如：合作方要一个能跟进进度的入口，你先看它能不能把通知和状态收拢，再决定接不接。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 57.385771097778274,
+      "heat": 45.87395303451791,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -5135,17 +5135,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 66,
-        "growth": 42,
-        "solo": 65,
+        "value": 64,
+        "growth": 32,
+        "solo": 63,
         "cross": 45,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 59
+        "total": 56
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5168,7 +5168,7 @@
       "useCase": "比如：项目文件散在各处，你先把要交付的资料放进一个能打开的位置，发给客户前自己再核对。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 57.23852284686718,
+      "heat": 45.77164041029478,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -5189,17 +5189,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 66,
-        "growth": 42,
-        "solo": 65,
-        "cross": 41,
+        "value": 64,
+        "growth": 32,
+        "solo": 63,
+        "cross": 42,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 59
+        "total": 56
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5222,7 +5222,7 @@
       "useCase": "比如：你有一个还说不清的小需求，先让它做出一版能点的样子，再决定值不值得继续做。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 57.96878093278715,
+      "heat": 46.2689094464423,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -5243,17 +5243,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 66,
-        "growth": 43,
-        "solo": 65,
+        "value": 64,
+        "growth": 33,
+        "solo": 63,
         "cross": 48,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5276,15 +5276,15 @@
       "useCase": "比如：苹果手机上要连续办几件小事，你让聊天助手先起草回复和待办，自己再逐条确认发出。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.55387732747216,
+      "heat": 99.55384298446832,
       "language": "iOS · Productivity · Free",
       "pricing": "iOS · Productivity · Free",
       "alternative": "agentic-awesome-skills",
       "publishedAt": "2023-04-21T07:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.776Z",
+      "collectedAt": "2027-01-01T07:57:50.455Z",
       "firstSeenAt": "2026-12-29T06:39:30.785Z",
-      "lastSeenAt": "2026-12-31T07:46:32.776Z",
-      "updatedAt": "2026-12-31T07:46:32.776Z",
+      "lastSeenAt": "2027-01-01T07:57:50.455Z",
+      "updatedAt": "2027-01-01T07:57:50.455Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5301,7 +5301,7 @@
       ],
       "score": {
         "value": 80,
-        "growth": 52,
+        "growth": 50,
         "solo": 67,
         "cross": 81,
         "innovation": 58,
@@ -5309,7 +5309,7 @@
         "ease": 96,
         "total": 71
       },
-      "growthVelocity": 0.09366951472338518,
+      "growthVelocity": -0.014476144183577738,
       "growthBasis": "delta",
       "tags": [
         "自动化",
@@ -5331,15 +5331,15 @@
       "useCase": "比如：口播视频字幕要逐句对齐，你在苹果手机上让它先出字幕和剪辑，自己再改错字。",
       "meta": "iOS · Photo & Video · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.70365859962446,
+      "heat": 99.70362420495071,
       "language": "iOS · Photo & Video · Free",
       "pricing": "iOS · Photo & Video · Free",
       "alternative": "Cinetic",
       "publishedAt": "2020-12-01T08:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.777Z",
+      "collectedAt": "2027-01-01T07:57:50.455Z",
       "firstSeenAt": "2026-12-29T06:39:30.785Z",
-      "lastSeenAt": "2026-12-31T07:46:32.777Z",
-      "updatedAt": "2026-12-31T07:46:32.777Z",
+      "lastSeenAt": "2027-01-01T07:57:50.455Z",
+      "updatedAt": "2027-01-01T07:57:50.455Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5364,7 +5364,7 @@
         "ease": 96,
         "total": 70
       },
-      "growthVelocity": -0.009680066637421313,
+      "growthVelocity": -0.009617282932771757,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑"
@@ -5387,15 +5387,15 @@
       "useCase": "比如：苹果手机里有三段活动素材，你剪成一条带字幕和配乐的短片，当晚发给客户看。",
       "meta": "iOS · Photo & Video · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.70365859962446,
+      "heat": 99.70362420495071,
       "language": "苹果电脑 · 影音 · 免费",
       "pricing": "苹果电脑 · 影音 · 免费",
       "alternative": "Cinetic",
       "publishedAt": "2016-04-28T09:49:51Z",
-      "collectedAt": "2026-12-31T07:46:32.784Z",
+      "collectedAt": "2027-01-01T07:57:50.464Z",
       "firstSeenAt": "2026-12-29T06:39:30.786Z",
-      "lastSeenAt": "2026-12-31T07:46:32.784Z",
-      "updatedAt": "2026-12-31T07:46:32.784Z",
+      "lastSeenAt": "2027-01-01T07:57:50.464Z",
+      "updatedAt": "2027-01-01T07:57:50.464Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5420,7 +5420,7 @@
         "ease": 96,
         "total": 76
       },
-      "growthVelocity": -0.009680067756315101,
+      "growthVelocity": -0.009617283705870514,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -5442,15 +5442,15 @@
       "useCase": "比如：远程访谈只能用手机录，你录完直接剪掉停顿，导出后就能发给剪辑前的自己备份。",
       "meta": "iOS · Photo & Video · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.36353247696039,
+      "heat": 99.3638966138666,
       "language": "iOS · Photo & Video · Free",
       "pricing": "iOS · Photo & Video · Free",
       "alternative": "Cinetic",
       "publishedAt": "2021-04-04T07:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.777Z",
+      "collectedAt": "2027-01-01T07:57:50.456Z",
       "firstSeenAt": "2026-12-29T06:39:30.786Z",
-      "lastSeenAt": "2026-12-31T07:46:32.777Z",
-      "updatedAt": "2026-12-31T07:46:32.777Z",
+      "lastSeenAt": "2027-01-01T07:57:50.456Z",
+      "updatedAt": "2027-01-01T07:57:50.456Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5475,7 +5475,7 @@
         "ease": 96,
         "total": 67
       },
-      "growthVelocity": -0.020779733936350256,
+      "growthVelocity": -0.02063153687031325,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑"
@@ -5497,15 +5497,15 @@
       "useCase": "比如：苹果手机拍的产品图背景杂，你先修干净再做成短视频封面，改完就能发。",
       "meta": "iOS · Photo & Video · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.70365859962446,
+      "heat": 99.70362420495071,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "OpenDesign",
       "publishedAt": "2013-01-02T22:14:40Z",
-      "collectedAt": "2026-12-31T07:46:32.781Z",
+      "collectedAt": "2027-01-01T07:57:50.459Z",
       "firstSeenAt": "2026-12-29T06:39:30.786Z",
-      "lastSeenAt": "2026-12-31T07:46:32.781Z",
-      "updatedAt": "2026-12-31T07:46:32.781Z",
+      "lastSeenAt": "2027-01-01T07:57:50.459Z",
+      "updatedAt": "2027-01-01T07:57:50.459Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5530,7 +5530,7 @@
         "ease": 96,
         "total": 77
       },
-      "growthVelocity": -0.009680067196868173,
+      "growthVelocity": -0.00961728337454246,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -5554,15 +5554,15 @@
       "useCase": "比如：客户需求和待办散在聊天里，你在手机上收进同一页，出门也能勾掉已经做完的。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29 · 重大更新",
       "stars": null,
-      "heat": 99.85234256322794,
+      "heat": 99.85230811726284,
       "language": "iOS · Productivity · Free",
       "pricing": "iOS · Productivity · Free",
       "alternative": "OpenDesign",
-      "publishedAt": "2026-12-31T07:46:26.614Z",
-      "collectedAt": "2026-12-31T07:46:32.778Z",
+      "publishedAt": "2027-01-01T07:57:45.204Z",
+      "collectedAt": "2027-01-01T07:57:50.457Z",
       "firstSeenAt": "2026-12-29T06:39:30.787Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5587,7 +5587,7 @@
         "ease": 96,
         "total": 68
       },
-      "growthVelocity": -0.004823341642476813,
+      "growthVelocity": -0.004792057994492975,
       "growthBasis": "delta",
       "tags": [
         "写作笔记"
@@ -5608,15 +5608,15 @@
       "useCase": "比如：苹果手机拍的竖屏素材要加转场和字幕，你在手机上剪完，直接发到短视频平台。",
       "meta": "iOS · Photo & Video · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 99.55387732747216,
+      "heat": 99.55384298446832,
       "language": "iOS · Photo & Video · Free",
       "pricing": "iOS · Photo & Video · Free",
       "alternative": "Wan 2.2 14B Image To Video Lightning",
       "publishedAt": "2017-09-24T19:09:37Z",
-      "collectedAt": "2026-12-31T07:46:32.778Z",
+      "collectedAt": "2027-01-01T07:57:50.457Z",
       "firstSeenAt": "2026-12-29T06:39:30.787Z",
-      "lastSeenAt": "2026-12-31T07:46:32.778Z",
-      "updatedAt": "2026-12-31T07:46:32.778Z",
+      "lastSeenAt": "2027-01-01T07:57:50.457Z",
+      "updatedAt": "2027-01-01T07:57:50.457Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5628,8 +5628,8 @@
       "pricingKind": "free",
       "alternatives": [
         "Wan 2.2 14B Image To Video Lightning",
-        "Cinetic",
-        "Filmora: Movie & Video Editor"
+        "Filmora: Movie & Video Editor",
+        "Cinetic"
       ],
       "score": {
         "value": 80,
@@ -5641,7 +5641,7 @@
         "ease": 96,
         "total": 69
       },
-      "growthVelocity": -0.014570648090215512,
+      "growthVelocity": -0.01447614451605918,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑"
@@ -5662,7 +5662,7 @@
       "useCase": "比如：一期访谈只有手机录音，你在苹果手机上剪掉口头禅、调好音量，导出后就能发布。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 65.67141775938673,
+      "heat": 57.20516179301579,
       "language": "iOS · Productivity · Free",
       "pricing": "iOS · Productivity · Free",
       "alternative": "Cinetic",
@@ -5687,13 +5687,13 @@
       ],
       "score": {
         "value": 80,
-        "growth": 53,
+        "growth": 43,
         "solo": 62,
-        "cross": 33,
+        "cross": 55,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 63
+        "total": 64
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5718,15 +5718,15 @@
       "useCase": "比如：苹果手机相册里有一张看不懂的表格截图，你让它读出来并整理成三条待办。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29 · 重大更新",
       "stars": null,
-      "heat": 75.32014675623016,
+      "heat": 74.41611870295601,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "anarlog",
       "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
-      "collectedAt": "2026-12-31T07:46:32.779Z",
+      "collectedAt": "2027-01-01T07:57:50.458Z",
       "firstSeenAt": "2026-12-29T06:39:30.787Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5773,7 +5773,7 @@
       "useCase": "比如：灵感和客户原话先记在苹果手机上，回头按关键词搜出来，补进正式方案。",
       "meta": "iOS · Productivity · Free · App Store · 2026-12-29",
       "stars": null,
-      "heat": 59.02931008490181,
+      "heat": 43.82678879072331,
       "language": "iOS · Productivity · Free",
       "pricing": "iOS · Productivity · Free",
       "alternative": "Skyfall",
@@ -5794,17 +5794,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 62,
-        "growth": 42,
+        "growth": 32,
         "solo": 52,
-        "cross": 56,
+        "cross": 51,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 58
+        "total": 55
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -5827,15 +5827,15 @@
       "useCase": "比如：安卓手机拍的口播要加字幕，你在手机上剪完，不用回到电脑就能发出去。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 95.74943853639572,
+      "heat": 96.60283720635863,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T06:39:28.422Z",
-      "collectedAt": "2026-12-31T07:46:32.779Z",
+      "collectedAt": "2027-01-01T07:57:50.457Z",
       "firstSeenAt": "2026-12-29T06:39:30.788Z",
-      "lastSeenAt": "2026-12-31T07:46:32.779Z",
-      "updatedAt": "2026-12-31T07:46:32.779Z",
+      "lastSeenAt": "2027-01-01T07:57:50.457Z",
+      "updatedAt": "2027-01-01T07:57:50.457Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5852,15 +5852,15 @@
       ],
       "score": {
         "value": 84,
-        "growth": 47,
+        "growth": 48,
         "solo": 67,
-        "cross": 40,
+        "cross": 41,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 64
+        "total": 65
       },
-      "growthVelocity": -0.1629195906524212,
+      "growthVelocity": -0.13569213551132564,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑"
@@ -5881,15 +5881,15 @@
       "useCase": "比如：安卓手机浏览客户网页时，你让助手先总结这一页，再决定要不要回复对方。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 94.15315687975229,
+      "heat": 94.99232815931492,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "Skyfall",
       "publishedAt": "2026-12-29T06:39:27.926Z",
-      "collectedAt": "2026-12-31T07:46:32.780Z",
+      "collectedAt": "2027-01-01T07:57:50.459Z",
       "firstSeenAt": "2026-12-29T06:39:30.788Z",
-      "lastSeenAt": "2026-12-31T07:46:32.780Z",
-      "updatedAt": "2026-12-31T07:46:32.780Z",
+      "lastSeenAt": "2027-01-01T07:57:50.459Z",
+      "updatedAt": "2027-01-01T07:57:50.459Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5902,19 +5902,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 84,
-        "growth": 46,
+        "growth": 47,
         "solo": 67,
-        "cross": 35,
+        "cross": 37,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 63
+        "total": 64
       },
-      "growthVelocity": -0.21425268918093412,
+      "growthVelocity": -0.18724734488715017,
       "growthBasis": "delta",
       "tags": [
         "网页制作"
@@ -5935,15 +5935,15 @@
       "useCase": "比如：安卓手机拍的人像背景太乱，你先修好再放进课程介绍页。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 79.34568455320824,
+      "heat": 98.11567791277719,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T06:39:28.700Z",
-      "collectedAt": "2026-12-30T07:44:39.259Z",
+      "collectedAt": "2027-01-01T07:57:50.460Z",
       "firstSeenAt": "2026-12-29T06:39:30.789Z",
-      "lastSeenAt": "2026-12-30T07:44:39.259Z",
-      "updatedAt": "2026-12-30T07:44:39.259Z",
+      "lastSeenAt": "2027-01-01T07:57:50.460Z",
+      "updatedAt": "2027-01-01T07:57:50.460Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -5960,16 +5960,16 @@
       ],
       "score": {
         "value": 86,
-        "growth": 53,
+        "growth": 51,
         "solo": 67,
-        "cross": 98,
+        "cross": 50,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 75
+        "total": 67
       },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
+      "growthVelocity": 0.04747814523528171,
+      "growthBasis": "delta",
       "tags": [
         "生图设计"
       ]
@@ -5989,7 +5989,7 @@
       "useCase": "比如：安卓手机要做多层字幕和贴纸，你在时间线上排好，导出一条能直接发布的成片。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 59.11345117619401,
+      "heat": 44.203232145919934,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "Cinetic",
@@ -6014,9 +6014,9 @@
       ],
       "score": {
         "value": 84,
-        "growth": 42,
+        "growth": 32,
         "solo": 67,
-        "cross": 76,
+        "cross": 91,
         "innovation": 52,
         "price": 78,
         "ease": 96,
@@ -6043,7 +6043,7 @@
       "useCase": "比如：安卓手机上想同时问两个助手同一句客户问题，你对比回答，挑更靠谱的那条再回复。",
       "meta": "Android · Google Play · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 59.099487688116774,
+      "heat": 44.20072521706567,
       "language": "Android · Google Play · 免费",
       "pricing": "Android · Google Play · 免费",
       "alternative": "Skyfall",
@@ -6064,17 +6064,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 84,
-        "growth": 42,
+        "growth": 32,
         "solo": 67,
-        "cross": 60,
+        "cross": 87,
         "innovation": 58,
         "price": 78,
         "ease": 96,
-        "total": 67
+        "total": 69
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6097,7 +6097,7 @@
       "useCase": "比如：安卓手机上来了一句含糊的客户提问，你先让它帮你想清楚怎么回，自己改完再发出。",
       "meta": "Android · PRODUCTIVITY · 免费 · Google Play · 2026-12-29",
       "stars": null,
-      "heat": 59.08517632656609,
+      "heat": 44.198155228417974,
       "language": "Android · PRODUCTIVITY · 免费",
       "pricing": "Android · PRODUCTIVITY · 免费",
       "alternative": "Skyfall",
@@ -6118,17 +6118,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 84,
-        "growth": 42,
+        "growth": 32,
         "solo": 67,
-        "cross": 56,
+        "cross": 83,
         "innovation": 58,
         "price": 78,
         "ease": 96,
-        "total": 66
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6150,16 +6150,16 @@
       "summary": "把故事或画面做成能动的短片，适合先试一集再决定要不要做下去。打开网页就能先试用。",
       "useCase": "比如：一个小故事只有分镜，你先做成能动的短片，看节奏对不对再决定做不做下一集。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
-      "stars": 173,
-      "heat": 61.97734695011164,
+      "stars": 187,
+      "heat": 62.892346010149126,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-10T11:37:59.000Z",
-      "collectedAt": "2026-12-31T07:46:32.781Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
       "firstSeenAt": "2026-12-29T06:39:30.792Z",
-      "lastSeenAt": "2026-12-31T07:46:32.781Z",
-      "updatedAt": "2026-12-31T07:46:32.781Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6170,21 +6170,21 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
         "value": 76,
-        "growth": 29,
+        "growth": 30,
         "solo": 71,
-        "cross": 66,
+        "cross": 71,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 64
+        "total": 65
       },
-      "growthVelocity": -1.1442048140997845,
+      "growthVelocity": -1.11096687033817,
       "growthBasis": "delta",
       "tags": [
         "网页制作"
@@ -6204,16 +6204,16 @@
       "summary": "修图。修照片用的，调亮、裁剪、加效果，改完就能发。打开网页就能先试用。同属设计与写作，这是其中第2款开源选择。",
       "useCase": "比如：旧海报颜色过时了，你在网页上改局部，不用整张重做就能再发一版。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
-      "stars": 107,
-      "heat": 56.24790871569275,
+      "stars": 120,
+      "heat": 57.599897129933495,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "OpenDesign",
       "publishedAt": "2026-12-15T13:03:54.000Z",
-      "collectedAt": "2026-12-31T07:46:32.782Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
       "firstSeenAt": "2026-12-29T06:39:30.792Z",
-      "lastSeenAt": "2026-12-31T07:46:32.782Z",
-      "updatedAt": "2026-12-31T07:46:32.782Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6230,15 +6230,15 @@
       ],
       "score": {
         "value": 98,
-        "growth": 27,
+        "growth": 28,
         "solo": 75,
-        "cross": 57,
+        "cross": 64,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 68
+        "total": 69
       },
-      "growthVelocity": -1.2923731307740902,
+      "growthVelocity": -1.244321673223702,
       "growthBasis": "delta",
       "tags": [
         "生图设计",
@@ -6261,7 +6261,7 @@
       "useCase": "比如：只有一张产品静图，你先让它动起来几秒，确认没有明显变形再放进介绍页。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 165,
-      "heat": 58.53726185721265,
+      "heat": 44.279116659601314,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "Wan2.2 14B Fast",
@@ -6282,13 +6282,13 @@
       "alternatives": [
         "Wan2.2 14B Fast",
         "Videoleap: AI Video Editor",
-        "Cinetic"
+        "Filmora: Movie & Video Editor"
       ],
       "score": {
-        "value": 80,
-        "growth": 43,
-        "solo": 75,
-        "cross": 29,
+        "value": 78,
+        "growth": 33,
+        "solo": 73,
+        "cross": 46,
         "innovation": 64,
         "price": 96,
         "ease": 62,
@@ -6316,10 +6316,10 @@
       "useCase": "比如：你想在网页里直接出图，先跑通一句提示，确认能嵌进自己的小工具再继续做。",
       "meta": "static · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 112,
-      "heat": 56.791590323266036,
+      "heat": 69.64219691378014,
       "language": "static",
       "pricing": "static · 开源，可装在自己电脑上用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-15T08:50:37.000Z",
       "collectedAt": "2026-12-31T07:46:32.782Z",
       "firstSeenAt": "2026-12-29T06:39:30.792Z",
@@ -6335,22 +6335,22 @@
       "mustSeeReason": null,
       "pricingKind": "open",
       "alternatives": [
-        "Cinetic",
         "Filmora: Movie & Video Editor",
+        "Cinetic",
         "TeraBox: 1TB Cloud & AI Space"
       ],
       "score": {
         "value": 62,
-        "growth": 27,
+        "growth": 53,
         "solo": 57,
-        "cross": 61,
+        "cross": 21,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 57
+        "total": 56
       },
-      "growthVelocity": -1.28636500389487,
-      "growthBasis": "delta",
+      "growthVelocity": 0,
+      "growthBasis": "recency",
       "tags": [
         "生图设计",
         "网页制作"
@@ -6371,7 +6371,7 @@
       "useCase": "比如：密码库只在电脑上好用，你在苹果手机上打开同一份库，出门也能取出客户后台的登录信息。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 57.907520408499614,
+      "heat": 43.69525431550356,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -6392,17 +6392,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 78,
-        "growth": 42,
+        "value": 76,
+        "growth": 32,
         "solo": 72,
-        "cross": 58,
+        "cross": 46,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 65
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6425,7 +6425,7 @@
       "useCase": "比如：落地页缺一块好看的组件，你挑一个现成样式放进去，改完文案就能上线。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 58.0605439660959,
+      "heat": 46.29720584144655,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "OpenDesign",
@@ -6449,14 +6449,14 @@
         "Ui.Vision"
       ],
       "score": {
-        "value": 52,
-        "growth": 43,
-        "solo": 47,
+        "value": 50,
+        "growth": 33,
+        "solo": 45,
         "cross": 53,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 54
+        "total": 51
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6481,7 +6481,7 @@
       "useCase": "比如：你想读一本公版书又怕生词卡住，打开对照页，看不懂的句子对着中文继续往下读。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 60.02305349583232,
+      "heat": 44.54619710097895,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -6502,17 +6502,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 74,
-        "growth": 43,
+        "value": 72,
+        "growth": 33,
         "solo": 67,
-        "cross": 86,
+        "cross": 55,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 68
+        "total": 61
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6535,7 +6535,7 @@
       "useCase": "比如：资料链接越存越乱，你用这个书签插件按项目收好，下次写方案时直接打开对应那一组。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 60.02305369246345,
+      "heat": 44.54619725501708,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -6556,17 +6556,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 84,
-        "growth": 43,
+        "value": 82,
+        "growth": 33,
         "solo": 80,
-        "cross": 93,
+        "cross": 61,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 75
+        "total": 68
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6589,7 +6589,7 @@
       "useCase": "比如：成片还缺声音，你先做出一段能铺进去的配乐，试听后再决定用不用。",
       "meta": "C · 开源，可装在自己电脑上用 · GitHub · 2026-12-29",
       "stars": 4430,
-      "heat": 58.57089310313914,
+      "heat": 44.052504977413925,
       "language": "C",
       "pricing": "C · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -6610,13 +6610,13 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 78,
-        "growth": 43,
+        "value": 76,
+        "growth": 33,
         "solo": 75,
-        "cross": 28,
+        "cross": 42,
         "innovation": 58,
         "price": 96,
         "ease": 62,
@@ -6644,7 +6644,7 @@
       "useCase": "比如：看到一篇回头还要用的公众号文章，你先存下来，写稿时再打开核对。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 60.02305369246345,
+      "heat": 44.54619725501708,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -6665,17 +6665,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 74,
-        "growth": 43,
+        "growth": 33,
         "solo": 72,
-        "cross": 93,
+        "cross": 61,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 70
+        "total": 63
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -6699,15 +6699,15 @@
       "useCase": "比如：写到一半要换一个助手继续问，你在当前网页打开扩展，不用再另开一堆标签。",
       "meta": "火狐扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 98.95009586275962,
+      "heat": 98.95006172804169,
       "language": "火狐扩展",
       "pricing": "火狐扩展",
       "alternative": "Skyfall",
       "publishedAt": "2026-02-25T00:25:41Z",
-      "collectedAt": "2026-12-31T07:46:32.783Z",
+      "collectedAt": "2027-01-01T07:57:50.463Z",
       "firstSeenAt": "2026-12-29T07:29:37.568Z",
-      "lastSeenAt": "2026-12-31T07:46:32.783Z",
-      "updatedAt": "2026-12-31T07:46:32.783Z",
+      "lastSeenAt": "2027-01-01T07:57:50.463Z",
+      "updatedAt": "2027-01-01T07:57:50.463Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6720,19 +6720,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 72,
         "growth": 49,
         "solo": 56,
-        "cross": 81,
+        "cross": 82,
         "innovation": 58,
         "price": 78,
         "ease": 96,
         "total": 67
       },
-      "growthVelocity": -0.03426466578165031,
+      "growthVelocity": -0.034042428239469374,
       "growthBasis": "delta",
       "tags": [
         "网页制作",
@@ -6754,15 +6754,15 @@
       "useCase": "比如：后台要反复填同一张表，你让这个扩展按记下的步骤点完，自己只核对最后结果。",
       "meta": "火狐扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": "火狐扩展",
       "pricing": "火狐扩展",
       "alternative": "OpenDesign",
       "publishedAt": "2026-11-18T19:36:44Z",
-      "collectedAt": "2026-12-31T07:46:32.783Z",
+      "collectedAt": "2027-01-01T07:57:50.463Z",
       "firstSeenAt": "2026-12-29T07:29:37.569Z",
-      "lastSeenAt": "2026-12-31T07:46:32.783Z",
-      "updatedAt": "2026-12-31T07:46:32.783Z",
+      "lastSeenAt": "2027-01-01T07:57:50.463Z",
+      "updatedAt": "2027-01-01T07:57:50.463Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6781,7 +6781,7 @@
         "value": 92,
         "growth": 50,
         "solo": 75,
-        "cross": 88,
+        "cross": 89,
         "innovation": 64,
         "price": 96,
         "ease": 96,
@@ -6809,15 +6809,15 @@
       "useCase": "比如：客户在网页表单里等回复，你直接在当前页面改好句子，复制后发出。",
       "meta": "火狐扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 97.473507528494,
+      "heat": 97.47347390315328,
       "language": "火狐扩展",
       "pricing": "火狐扩展",
       "alternative": "Skyfall",
       "publishedAt": "2026-11-18T08:36:33Z",
-      "collectedAt": "2026-12-31T07:46:32.783Z",
+      "collectedAt": "2027-01-01T07:57:50.463Z",
       "firstSeenAt": "2026-12-29T07:29:37.569Z",
-      "lastSeenAt": "2026-12-31T07:46:32.783Z",
-      "updatedAt": "2026-12-31T07:46:32.783Z",
+      "lastSeenAt": "2027-01-01T07:57:50.463Z",
+      "updatedAt": "2027-01-01T07:57:50.463Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6830,19 +6830,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 88,
         "growth": 49,
         "solo": 62,
-        "cross": 74,
+        "cross": 75,
         "innovation": 58,
         "price": 78,
         "ease": 96,
         "total": 71
       },
-      "growthVelocity": -0.08228827168442901,
+      "growthVelocity": -0.08175455735810475,
       "growthBasis": "delta",
       "tags": [
         "AI 编程",
@@ -6866,15 +6866,15 @@
       "useCase": "比如：一条短视频要连出几版，你让扩展按清单生成，下好文件后再挑能发的那条。",
       "meta": "谷歌浏览器扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 85.28165102117342,
+      "heat": 85.28162160164554,
       "language": "谷歌浏览器扩展",
       "pricing": "谷歌浏览器扩展",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:34.325Z",
-      "collectedAt": "2026-12-31T07:46:32.783Z",
+      "collectedAt": "2027-01-01T07:57:50.463Z",
       "firstSeenAt": "2026-12-29T07:29:37.569Z",
-      "lastSeenAt": "2026-12-31T07:46:32.783Z",
-      "updatedAt": "2026-12-31T07:46:32.783Z",
+      "lastSeenAt": "2027-01-01T07:57:50.463Z",
+      "updatedAt": "2027-01-01T07:57:50.463Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6893,13 +6893,13 @@
         "value": 80,
         "growth": 42,
         "solo": 62,
-        "cross": 46,
+        "cross": 47,
         "innovation": 64,
         "price": 78,
         "ease": 96,
         "total": 64
       },
-      "growthVelocity": -0.47044013164831,
+      "growthVelocity": -0.4673888996447621,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -6922,15 +6922,15 @@
       "useCase": "比如：同一套画面要按固定步骤出图再出视频，你把步骤排好，让扩展自己跑完。",
       "meta": "谷歌浏览器扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 85.28165102117342,
+      "heat": 85.28162160164554,
       "language": "谷歌浏览器扩展",
       "pricing": "谷歌浏览器扩展",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:34.430Z",
-      "collectedAt": "2026-12-31T07:46:32.784Z",
+      "collectedAt": "2027-01-01T07:57:50.464Z",
       "firstSeenAt": "2026-12-29T07:29:37.569Z",
-      "lastSeenAt": "2026-12-31T07:46:32.784Z",
-      "updatedAt": "2026-12-31T07:46:32.784Z",
+      "lastSeenAt": "2027-01-01T07:57:50.464Z",
+      "updatedAt": "2027-01-01T07:57:50.464Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -6949,13 +6949,13 @@
         "value": 80,
         "growth": 42,
         "solo": 67,
-        "cross": 46,
+        "cross": 47,
         "innovation": 70,
         "price": 78,
         "ease": 96,
         "total": 65
       },
-      "growthVelocity": -0.47044013164831,
+      "growthVelocity": -0.46738890501214947,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -6979,15 +6979,15 @@
       "useCase": "比如：一组商品要出很多张图，你把提示写成清单，让扩展按顺序批量生成。",
       "meta": "谷歌浏览器扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 85.28165102117342,
+      "heat": 85.28162160164554,
       "language": "谷歌浏览器扩展",
       "pricing": "谷歌浏览器扩展",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:35.005Z",
-      "collectedAt": "2026-12-31T07:46:32.784Z",
+      "collectedAt": "2027-01-01T07:57:50.464Z",
       "firstSeenAt": "2026-12-29T07:29:37.569Z",
-      "lastSeenAt": "2026-12-31T07:46:32.784Z",
-      "updatedAt": "2026-12-31T07:46:32.784Z",
+      "lastSeenAt": "2027-01-01T07:57:50.464Z",
+      "updatedAt": "2027-01-01T07:57:50.464Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7006,13 +7006,13 @@
         "value": 80,
         "growth": 42,
         "solo": 62,
-        "cross": 46,
+        "cross": 47,
         "innovation": 64,
         "price": 78,
         "ease": 96,
         "total": 64
       },
-      "growthVelocity": -0.47044013164831,
+      "growthVelocity": -0.46738890501214947,
       "growthBasis": "delta",
       "tags": [
         "自动化",
@@ -7034,15 +7034,15 @@
       "useCase": "比如：只有一段文案和一张产品图，你在浏览器里先生成几秒样片，确认能用再继续做。",
       "meta": "谷歌浏览器扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 85.28165102117342,
+      "heat": 85.28162160164554,
       "language": "谷歌浏览器扩展",
       "pricing": "谷歌浏览器扩展",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:34.137Z",
-      "collectedAt": "2026-12-31T07:46:32.784Z",
+      "collectedAt": "2027-01-01T07:57:50.464Z",
       "firstSeenAt": "2026-12-29T07:29:37.569Z",
-      "lastSeenAt": "2026-12-31T07:46:32.784Z",
-      "updatedAt": "2026-12-31T07:46:32.784Z",
+      "lastSeenAt": "2027-01-01T07:57:50.464Z",
+      "updatedAt": "2027-01-01T07:57:50.464Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7061,13 +7061,13 @@
         "value": 80,
         "growth": 42,
         "solo": 62,
-        "cross": 46,
+        "cross": 47,
         "innovation": 64,
         "price": 78,
         "ease": 96,
         "total": 64
       },
-      "growthVelocity": -0.47044013164831,
+      "growthVelocity": -0.46738890501214947,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -7089,7 +7089,7 @@
       "useCase": "比如：稿子改完准备发给客户前，你先用它看一眼像不像机器写的，再决定要不要重写。",
       "meta": "谷歌浏览器扩展 · 浏览器扩展 · 2026-12-29",
       "stars": null,
-      "heat": 76.63780686682105,
+      "heat": 59.27934413747256,
       "language": "谷歌浏览器扩展",
       "pricing": "谷歌浏览器扩展",
       "alternative": "OpenDesign",
@@ -7114,13 +7114,13 @@
       ],
       "score": {
         "value": 70,
-        "growth": 53,
+        "growth": 43,
         "solo": 54,
         "cross": 97,
         "innovation": 58,
         "price": 78,
         "ease": 96,
-        "total": 69
+        "total": 67
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7144,15 +7144,15 @@
       "useCase": "比如：这期节目要补一段旁白，你在苹果电脑上录好并剪掉杂音，再导出发布。",
       "meta": "苹果电脑 · 效率 · 免费 · Mac 应用 · 2026-12-29",
       "stars": null,
-      "heat": 64.47644132436848,
+      "heat": 64.47641908199348,
       "language": "苹果电脑 · 效率 · 免费",
       "pricing": "苹果电脑 · 效率 · 免费",
       "alternative": "VoiceStudio",
       "publishedAt": "2025-05-01T07:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.784Z",
+      "collectedAt": "2027-01-01T07:57:50.464Z",
       "firstSeenAt": "2026-12-29T07:29:37.570Z",
-      "lastSeenAt": "2026-12-31T07:46:32.784Z",
-      "updatedAt": "2026-12-31T07:46:32.784Z",
+      "lastSeenAt": "2027-01-01T07:57:50.464Z",
+      "updatedAt": "2027-01-01T07:57:50.464Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7171,13 +7171,13 @@
         "value": 82,
         "growth": 30,
         "solo": 72,
-        "cross": 52,
+        "cross": 58,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 63
+        "total": 64
       },
-      "growthVelocity": -1.1074456536396045,
+      "growthVelocity": -1.092200660198643,
       "growthBasis": "delta",
       "tags": [
         "语音配音",
@@ -7199,15 +7199,15 @@
       "useCase": "比如：方案写到一半要补一段说明，你在苹果电脑上把要求说清楚，改完再贴回文档。",
       "meta": "苹果电脑 · 效率 · 免费 · Mac 应用 · 2026-12-29",
       "stars": null,
-      "heat": 91.77773673977995,
+      "heat": 91.77770507930373,
       "language": "苹果电脑 · 效率 · 免费",
       "pricing": "苹果电脑 · 效率 · 免费",
       "alternative": "Skyfall",
       "publishedAt": "2023-05-02T07:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.785Z",
+      "collectedAt": "2027-01-01T07:57:50.465Z",
       "firstSeenAt": "2026-12-29T07:29:37.570Z",
-      "lastSeenAt": "2026-12-31T07:46:32.785Z",
-      "updatedAt": "2026-12-31T07:46:32.785Z",
+      "lastSeenAt": "2027-01-01T07:57:50.465Z",
+      "updatedAt": "2027-01-01T07:57:50.465Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7220,19 +7220,19 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 84,
         "growth": 45,
         "solo": 72,
-        "cross": 79,
+        "cross": 90,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 70
+        "total": 72
       },
-      "growthVelocity": -0.2873034764078836,
+      "growthVelocity": -0.27670592036214264,
       "growthBasis": "delta",
       "tags": [
         "桌面效率"
@@ -7253,15 +7253,15 @@
       "useCase": "比如：两段采访要调色并对齐声音，你在苹果电脑上剪完，再导出给客户看的成片。",
       "meta": "苹果电脑 · 影音 · 免费 · Mac 应用 · 2026-12-29",
       "stars": null,
-      "heat": 44.33615917716998,
+      "heat": 44.33614388256844,
       "language": "苹果电脑 · 影音 · 免费",
       "pricing": "苹果电脑 · 影音 · 免费",
       "alternative": "Cinetic",
       "publishedAt": "2012-12-07T08:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.785Z",
+      "collectedAt": "2027-01-01T07:57:50.465Z",
       "firstSeenAt": "2026-12-29T07:29:37.570Z",
-      "lastSeenAt": "2026-12-31T07:46:32.785Z",
-      "updatedAt": "2026-12-31T07:46:32.785Z",
+      "lastSeenAt": "2027-01-01T07:57:50.465Z",
+      "updatedAt": "2027-01-01T07:57:50.465Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7280,13 +7280,13 @@
         "value": 52,
         "growth": 21,
         "solo": 41,
-        "cross": 25,
+        "cross": 26,
         "innovation": 52,
         "price": 78,
         "ease": 96,
         "total": 45
       },
-      "growthVelocity": -1.6123225712640807,
+      "growthVelocity": -1.594511693623357,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -7308,15 +7308,15 @@
       "useCase": "比如：一期访谈录音里停顿太多，你在苹果电脑上剪掉空白，导出后就能发布。",
       "meta": "苹果电脑 · 工具 · 免费 · Mac 应用 · 2026-12-29",
       "stars": null,
-      "heat": 44.33615917716998,
+      "heat": 44.33614388256844,
       "language": "苹果电脑 · 工具 · 免费",
       "pricing": "苹果电脑 · 工具 · 免费",
       "alternative": "Cinetic",
       "publishedAt": "2026-09-12T07:00:00Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.466Z",
       "firstSeenAt": "2026-12-29T07:29:37.572Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.466Z",
+      "updatedAt": "2027-01-01T07:57:50.466Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7335,13 +7335,13 @@
         "value": 82,
         "growth": 21,
         "solo": 67,
-        "cross": 25,
+        "cross": 26,
         "innovation": 52,
         "price": 78,
         "ease": 96,
         "total": 56
       },
-      "growthVelocity": -1.6123225899004994,
+      "growthVelocity": -1.5945117119343655,
       "growthBasis": "delta",
       "tags": [
         "语音配音",
@@ -7363,7 +7363,7 @@
       "useCase": "比如：开会时记下的三点还散着，你在苹果电脑上收进同一本笔记，晚上按这三点改方案。",
       "meta": "苹果电脑 · 效率 · 免费 · Mac 应用 · 2026-12-29",
       "stars": null,
-      "heat": 79.34568603850016,
+      "heat": 59.93552376863193,
       "language": "苹果电脑 · 效率 · 免费",
       "pricing": "苹果电脑 · 效率 · 免费",
       "alternative": "anarlog",
@@ -7388,13 +7388,13 @@
       ],
       "score": {
         "value": 48,
-        "growth": 53,
+        "growth": 43,
         "solo": 63,
-        "cross": 86,
+        "cross": 81,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 63
+        "total": 60
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7418,7 +7418,7 @@
       "useCase": "比如：明天要见客户，你把会议笔记和当天日程放在一起，出门前再核对要带的材料。",
       "meta": "苹果电脑 · 效率 · 免费 · Mac 应用 · 2026-12-29",
       "stars": null,
-      "heat": 57.82797345991374,
+      "heat": 44.289065944801514,
       "language": "苹果电脑 · 效率 · 免费",
       "pricing": "苹果电脑 · 效率 · 免费",
       "alternative": "anarlog",
@@ -7442,14 +7442,14 @@
         "PawMuse"
       ],
       "score": {
-        "value": 48,
-        "growth": 43,
-        "solo": 63,
-        "cross": 68,
+        "value": 46,
+        "growth": 33,
+        "solo": 61,
+        "cross": 72,
         "innovation": 52,
         "price": 78,
         "ease": 96,
-        "total": 58
+        "total": 56
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7473,15 +7473,15 @@
       "useCase": "比如：海报和短视频都还没定稿，你先各出一版，挑能用的再继续改。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · AI 工具目录 · 2026-12-29",
       "stars": null,
-      "heat": 97.8118235515938,
+      "heat": 97.81178980954455,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "OpenDesign",
       "publishedAt": "2026-12-29T07:29:33.039Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.466Z",
       "firstSeenAt": "2026-12-29T07:29:37.572Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.466Z",
+      "updatedAt": "2027-01-01T07:57:50.466Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7500,13 +7500,13 @@
         "value": 66,
         "growth": 49,
         "solo": 57,
-        "cross": 53,
+        "cross": 55,
         "innovation": 58,
         "price": 78,
         "ease": 84,
         "total": 61
       },
-      "growthVelocity": -0.07130278793634087,
+      "growthVelocity": -0.07084032445188893,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑",
@@ -7529,15 +7529,15 @@
       "useCase": "比如：两段素材颜色对不上，你先把其中一段的色调套过去，再决定要不要重拍。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · AI 工具目录 · 2026-12-29",
       "stars": null,
-      "heat": 96.0390584088121,
+      "heat": 96.03902527831191,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:33.039Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.467Z",
       "firstSeenAt": "2026-12-29T07:29:37.573Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7556,13 +7556,13 @@
         "value": 54,
         "growth": 48,
         "solo": 49,
-        "cross": 40,
+        "cross": 42,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 54
+        "total": 55
       },
-      "growthVelocity": -0.1287472769366448,
+      "growthVelocity": -0.1279122336642679,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑"
@@ -7583,7 +7583,7 @@
       "useCase": "比如：成片里的嘴型和声音对不上，你先对一版口型，看过再决定用不用。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · AI 工具目录 · 2026-12-29",
       "stars": null,
-      "heat": 59.867019274454165,
+      "heat": 44.51845705745858,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
@@ -7607,14 +7607,14 @@
         "OpenCut"
       ],
       "score": {
-        "value": 50,
-        "growth": 43,
-        "solo": 45,
+        "value": 48,
+        "growth": 33,
+        "solo": 43,
         "cross": 94,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 60
+        "total": 57
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7637,15 +7637,15 @@
       "useCase": "比如：课程只有讲稿，你先做成一段带旁白的白板视频，发给学员看节奏对不对。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · AI 工具目录 · 2026-12-29",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:33.039Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.467Z",
       "firstSeenAt": "2026-12-29T07:29:37.573Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7664,11 +7664,11 @@
         "value": 54,
         "growth": 50,
         "solo": 49,
-        "cross": 78,
+        "cross": 80,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 60
+        "total": 61
       },
       "growthVelocity": 0,
       "growthBasis": "delta",
@@ -7691,15 +7691,15 @@
       "useCase": "比如：一场一小时的分享要发短视频，你先剪出几段能单独看的片段。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · AI 工具目录 · 2026-12-29",
       "stars": null,
-      "heat": 99.470134594076,
+      "heat": 98.92913515873806,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-29T07:29:33.039Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.467Z",
       "firstSeenAt": "2026-12-29T07:29:37.573Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -7716,15 +7716,15 @@
       ],
       "score": {
         "value": 54,
-        "growth": 50,
+        "growth": 49,
         "solo": 45,
-        "cross": 65,
+        "cross": 67,
         "innovation": 58,
         "price": 78,
         "ease": 48,
         "total": 56
       },
-      "growthVelocity": -0.01730410349581426,
+      "growthVelocity": -0.03955624233240096,
       "growthBasis": "delta",
       "tags": [
         "视频剪辑"
@@ -7745,7 +7745,7 @@
       "useCase": "比如：客户随口提的要求你先记下来，晚上再整理进第二天的待办。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-29",
       "stars": null,
-      "heat": 60.02305349583232,
+      "heat": 44.54619710097895,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "agentic-awesome-skills",
@@ -7770,13 +7770,13 @@
       ],
       "score": {
         "value": 78,
-        "growth": 43,
+        "growth": 33,
         "solo": 67,
-        "cross": 86,
+        "cross": 55,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 69
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7800,7 +7800,7 @@
       "useCase": "比如：客户资料散在聊天和文档里，你先收进一处，回头用一句话把交付范围找出来。",
       "meta": "开源，可免费拿走使用 · Product Hunt · 2026-12-29",
       "stars": null,
-      "heat": 60.023051922783225,
+      "heat": 46.869625871788585,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -7821,17 +7821,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
-        "value": 80,
-        "growth": 43,
-        "solo": 80,
-        "cross": 92,
+        "value": 78,
+        "growth": 33,
+        "solo": 78,
+        "cross": 91,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 74
+        "total": 71
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7854,7 +7854,7 @@
       "useCase": "比如：准备换日常写稿用的模型前，你先拿自己的真实问题试一次，再决定用不用。",
       "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-29",
       "stars": 52,
-      "heat": 57.70266388006135,
+      "heat": 44.126153343847626,
       "language": "gradio",
       "pricing": "gradio · 开源，可装在自己电脑上用",
       "alternative": "Skyfall",
@@ -7875,17 +7875,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 86,
-        "growth": 43,
+        "growth": 33,
         "solo": 75,
-        "cross": 22,
+        "cross": 27,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 63
+        "total": 62
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -7909,7 +7909,7 @@
       "useCase": "比如：视频画面已经剪好，你补上一段旁白，听一遍没问题再发布。",
       "meta": "开源，可免费拿走使用 · GitHub · 2026-12-30",
       "stars": 815,
-      "heat": 58.54376040135323,
+      "heat": 70.1549317027118,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "anarlog",
@@ -7934,16 +7934,16 @@
       ],
       "score": {
         "value": 76,
-        "growth": 27,
+        "growth": 53,
         "solo": 94,
-        "cross": 71,
+        "cross": 36,
         "innovation": 58,
         "price": 96,
         "ease": 62,
         "total": 68
       },
-      "growthVelocity": -1.2521279284517708,
-      "growthBasis": "delta",
+      "growthVelocity": 0,
+      "growthBasis": "recency",
       "tags": [
         "语音配音"
       ]
@@ -7963,7 +7963,7 @@
       "useCase": "比如：客户要一版能看的稿，你先用它完成“:   –”，改完再发出去。",
       "meta": "开源，可免费拿走使用 · Hacker News · 2026-12-30",
       "stars": null,
-      "heat": 79.3456832801009,
+      "heat": 62.862557551707745,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "OpenDesign",
@@ -7988,13 +7988,13 @@
       ],
       "score": {
         "value": 76,
-        "growth": 53,
+        "growth": 43,
         "solo": 72,
-        "cross": 95,
+        "cross": 85,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 74
+        "total": 71
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8018,7 +8018,7 @@
       "useCase": "比如：客户要一版新说明，你把要求说清楚，改完自己再看一遍后发出。",
       "meta": "开源，可免费拿走使用 · Product Hunt · 2026-12-30",
       "stars": null,
-      "heat": 79.34568349228546,
+      "heat": 62.86255771981347,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -8038,18 +8038,18 @@
       "pricingKind": "open",
       "alternatives": [
         "Skyfall",
-        "Open WebUI",
+        "ai-pose-gallery-zh",
         "MinerU"
       ],
       "score": {
         "value": 84,
-        "growth": 53,
+        "growth": 43,
         "solo": 80,
         "cross": 98,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 78
+        "total": 76
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8072,7 +8072,7 @@
       "useCase": "比如：你先拿一件今天就要交的具体事情试用，确认结果能直接用，再决定留不留。",
       "meta": "Android · PRODUCTIVITY · 免费 · Google Play · 2026-12-30",
       "stars": null,
-      "heat": 79.25924427884266,
+      "heat": 60.22411702556287,
       "language": "Android · PRODUCTIVITY · 免费",
       "pricing": "Android · PRODUCTIVITY · 免费",
       "alternative": "anarlog",
@@ -8097,13 +8097,13 @@
       ],
       "score": {
         "value": 84,
-        "growth": 53,
+        "growth": 43,
         "solo": 85,
-        "cross": 94,
+        "cross": 98,
         "innovation": 58,
         "price": 78,
         "ease": 96,
-        "total": 77
+        "total": 75
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8125,16 +8125,16 @@
       "summary": "随手记下想法和待办，回头查找也方便。打开网页就能先试用。",
       "useCase": "比如：今天的事情有点散，你先用它完成“,   .”，避免回头再找一遍。",
       "meta": "static · 开源，可装在自己电脑上用 · Hugging Face · 2026-12-30",
-      "stars": 192,
-      "heat": 63.22234533488447,
+      "stars": 208,
+      "heat": 64.164166558405,
       "language": "static",
       "pricing": "static · 开源，可装在自己电脑上用",
       "alternative": "anarlog",
       "publishedAt": "2026-12-29T03:39:00.000Z",
-      "collectedAt": "2026-12-31T07:46:32.782Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
       "firstSeenAt": "2026-12-30T07:44:39.261Z",
-      "lastSeenAt": "2026-12-31T07:46:32.782Z",
-      "updatedAt": "2026-12-31T07:46:32.782Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8151,15 +8151,15 @@
       ],
       "score": {
         "value": 66,
-        "growth": 30,
+        "growth": 31,
         "solo": 83,
-        "cross": 70,
+        "cross": 75,
         "innovation": 58,
         "price": 96,
         "ease": 62,
-        "total": 64
+        "total": 65
       },
-      "growthVelocity": -1.1134058645133122,
+      "growthVelocity": -1.075923773496117,
       "growthBasis": "delta",
       "tags": [
         "写作笔记",
@@ -8181,7 +8181,7 @@
       "useCase": "比如：你接到一件具体的活，先用它完成“历时一个月，手机本机运行的助手工具上线了”，确认结果能用再交给对方。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 74.24242470623753,
+      "heat": 58.85247125980487,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "agentic-awesome-skills",
@@ -8206,13 +8206,13 @@
       ],
       "score": {
         "value": 86,
-        "growth": 53,
+        "growth": 43,
         "solo": 80,
-        "cross": 67,
+        "cross": 68,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 74
+        "total": 72
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8235,7 +8235,7 @@
       "useCase": "比如：你一个人维护这个小项目时，先用它处理“告别  内存爆炸与  陷阱：我开源了一套纯  跨平台  ”，做完自己再检查一遍。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 74.24242470623753,
+      "heat": 58.85247125980487,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Browser Use",
@@ -8260,13 +8260,13 @@
       ],
       "score": {
         "value": 74,
-        "growth": 53,
+        "growth": 43,
         "solo": 82,
-        "cross": 67,
+        "cross": 68,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 71
+        "total": 69
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8289,7 +8289,7 @@
       "useCase": "比如：你把刚拍的素材拿来剪，加上字幕后先导出一条能发给客户看的短视频。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 79.34568497757736,
+      "heat": 59.74632442925686,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -8310,17 +8310,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 74,
-        "growth": 53,
+        "growth": 43,
         "solo": 67,
-        "cross": 99,
+        "cross": 79,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 71
+        "total": 66
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8343,7 +8343,7 @@
       "useCase": "比如：一条内容还差最后一步，你先用它完成“做了个网页，给小镇定一条怪规矩，方块人就演给你看”，看过效果再发布。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 74.24242470623753,
+      "heat": 58.85247125980487,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Cinetic",
@@ -8368,13 +8368,13 @@
       ],
       "score": {
         "value": 44,
-        "growth": 53,
+        "growth": 43,
         "solo": 39,
-        "cross": 67,
+        "cross": 68,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 55
+        "total": 53
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8397,7 +8397,7 @@
       "useCase": "比如：你接到一件具体的活，先用它完成“签页集 —— 又一款书签新标签页”，确认结果能用再交给对方。",
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 74.24242490477506,
+      "heat": 58.85247145312781,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -8418,17 +8418,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 84,
-        "growth": 53,
+        "growth": 43,
         "solo": 80,
-        "cross": 67,
+        "cross": 75,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 73
+        "total": 72
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8451,7 +8451,7 @@
       "useCase": "比如：你接到一件具体的活，先用它完成“做了一个模拟器，可以在网页上直接控制一个从而熟悉的日常操”，确认结果能用再交给对方。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 74.24242490477506,
+      "heat": 58.85247145312781,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -8472,17 +8472,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 74,
-        "growth": 53,
+        "growth": 43,
         "solo": 65,
-        "cross": 67,
+        "cross": 75,
         "innovation": 58,
         "price": 78,
         "ease": 84,
-        "total": 67
+        "total": 66
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8505,7 +8505,7 @@
       "useCase": "比如：你接到一件具体的活，先用它完成“新开发了一个照片清理的应用，送一批兑换码”，确认结果能用再交给对方。",
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-30",
       "stars": null,
-      "heat": 74.24242490477506,
+      "heat": 58.85247145312781,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -8526,17 +8526,17 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 66,
-        "growth": 53,
+        "growth": 43,
         "solo": 65,
-        "cross": 67,
+        "cross": 75,
         "innovation": 52,
         "price": 78,
         "ease": 84,
-        "total": 64
+        "total": 63
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
@@ -8559,15 +8559,15 @@
       "useCase": "比如：客服问题总是重复，你更新助手平台后，先拿三条真实问题试，看回答能不能直接用。",
       "meta": "开源，刚发布了能直接用的更新 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": null,
       "pricing": "开源，刚发布了能直接用的更新",
       "alternative": "Browser Use",
       "publishedAt": "2026-12-25T04:21:58Z",
       "collectedAt": "2026-12-30T07:44:39.267Z",
       "firstSeenAt": "2026-12-30T07:44:39.267Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8613,15 +8613,15 @@
       "useCase": "比如：每天要打开几个后台抄数字，你更新浏览器助手后，先让它跑一遍，自己再核对结果。",
       "meta": "开源，刚发布了能直接用的更新 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": null,
       "pricing": "开源，刚发布了能直接用的更新",
       "alternative": "n8n",
       "publishedAt": "2026-11-16T00:51:24Z",
       "collectedAt": "2026-12-30T07:44:39.267Z",
       "firstSeenAt": "2026-12-30T07:44:39.267Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8668,15 +8668,15 @@
       "useCase": "比如：出门前要断网改稿，你更新本机模型工具后，继续用已经装好的模型把说明改完。",
       "meta": "开源，刚发布了能直接用的更新 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": null,
       "pricing": "开源，刚发布了能直接用的更新",
       "alternative": "Browser Use",
       "publishedAt": "2026-12-18T06:35:52Z",
       "collectedAt": "2026-12-30T07:44:39.267Z",
       "firstSeenAt": "2026-12-30T07:44:39.267Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8722,15 +8722,15 @@
       "useCase": "比如：客户网站有个按钮点了没反应，你让刚更新的写代码助手先看项目再改，改完自己点一遍。",
       "meta": "官方刚发布，打开就能先试用 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 97.63355856623424,
+      "heat": 97.63352488568088,
       "language": null,
       "pricing": "官方刚发布，打开就能先试用",
       "alternative": "Skyfall",
       "publishedAt": "Mon, 07 Dec 2026 00:00:00 GMT",
       "collectedAt": "2026-12-30T07:44:39.267Z",
       "firstSeenAt": "2026-12-30T07:44:39.267Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8743,7 +8743,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 70,
@@ -8755,7 +8755,7 @@
         "ease": 84,
         "total": 62
       },
-      "growthVelocity": -0.07709256737431411,
+      "growthVelocity": -0.03842111520446311,
       "growthBasis": "delta",
       "tags": [
         "AI 编程",
@@ -8777,15 +8777,15 @@
       "useCase": "比如：你想先试一个新模型能不能出图或转写，打开公开页面跑一条自己的材料，再决定留不留。",
       "meta": "开源，刚发布了能直接用的更新 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 97.63355856623424,
+      "heat": 97.63352488568088,
       "language": null,
       "pricing": "开源，刚发布了能直接用的更新",
       "alternative": "Skyfall",
       "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
       "collectedAt": "2026-12-30T07:44:39.267Z",
       "firstSeenAt": "2026-12-30T07:44:39.267Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8798,7 +8798,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 90,
@@ -8810,7 +8810,7 @@
         "ease": 84,
         "total": 72
       },
-      "growthVelocity": -0.07709256737431411,
+      "growthVelocity": -0.03842111520446311,
       "growthBasis": "delta",
       "tags": [
         "语音配音",
@@ -8833,15 +8833,15 @@
       "useCase": "比如：每天要把表格里的新线索记进笔记，你更新自动流程后，先跑一遍确认没有漏记。",
       "meta": "开源，刚发布了能直接用的更新 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": null,
       "pricing": "开源，刚发布了能直接用的更新",
       "alternative": "Browser Use",
       "publishedAt": "2026-12-30T16:53:25Z",
       "collectedAt": "2026-12-30T07:44:39.267Z",
       "firstSeenAt": "2026-12-30T07:44:39.267Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.467Z",
+      "updatedAt": "2027-01-01T07:57:50.467Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8888,15 +8888,15 @@
       "useCase": "比如：同一套画面要反复出图，你更新节点工具后，先跑一条旧流程，确认新版本还能出片。",
       "meta": "开源，刚发布了能直接用的更新 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 99.99991068246338,
       "language": null,
       "pricing": "开源，刚发布了能直接用的更新",
       "alternative": "Browser Use",
       "publishedAt": "2026-12-23T23:44:35Z",
       "collectedAt": "2026-12-30T07:44:39.268Z",
       "firstSeenAt": "2026-12-30T07:44:39.268Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8943,15 +8943,15 @@
       "useCase": "比如：客户要改一版落地页，你在刚更新的设计稿里改完，导出能看的页面再发给对方。",
       "meta": "官方刚发布，打开就能先试用 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 97.63355856623424,
+      "heat": 97.63352488568088,
       "language": null,
       "pricing": "官方刚发布，打开就能先试用",
       "alternative": "OpenFigma MCP",
-      "publishedAt": "2026-12-31T07:46:26.687Z",
+      "publishedAt": "2027-01-01T07:57:45.337Z",
       "collectedAt": "2026-12-30T07:44:39.268Z",
       "firstSeenAt": "2026-12-30T07:44:39.268Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -8976,7 +8976,7 @@
         "ease": 84,
         "total": 58
       },
-      "growthVelocity": -0.07709256826540713,
+      "growthVelocity": -0.03842111542579192,
       "growthBasis": "delta",
       "tags": [
         "生图设计",
@@ -8999,15 +8999,15 @@
       "useCase": "比如：写方案前要核对一组资料，你用刚更新的搜索和对话先查清楚，再把结论写进稿子。",
       "meta": "官方刚发布，打开就能先试用 · 官方更新 · 重大更新 · 2026-12-30",
       "stars": null,
-      "heat": 97.63355856623424,
+      "heat": 97.63352488568088,
       "language": null,
       "pricing": "官方刚发布，打开就能先试用",
       "alternative": "Skyfall",
-      "publishedAt": "2026-12-31T07:46:26.732Z",
+      "publishedAt": "2027-01-01T07:57:45.304Z",
       "collectedAt": "2026-12-30T07:44:39.268Z",
       "firstSeenAt": "2026-12-30T07:44:39.268Z",
-      "lastSeenAt": "2026-12-31T07:46:32.787Z",
-      "updatedAt": "2026-12-31T07:46:32.787Z",
+      "lastSeenAt": "2027-01-01T07:57:50.468Z",
+      "updatedAt": "2027-01-01T07:57:50.468Z",
       "curated": false,
       "dataOrigin": "migrated",
       "isSeed": false,
@@ -9020,7 +9020,7 @@
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
       "score": {
         "value": 74,
@@ -9032,7 +9032,7 @@
         "ease": 84,
         "total": 63
       },
-      "growthVelocity": -0.07709256826540713,
+      "growthVelocity": -0.03842111542579192,
       "growthBasis": "delta",
       "tags": [
         "网页制作"
@@ -9051,12 +9051,9 @@
       "category": "独立开发",
       "summary": "这是一套现成技能包，帮你把一类重复工作交给助手去做。代码公开，想改也可以自己改。同属独立开发，这是其中第2款开源选择。同属独立开发，这是其中第2款开源选择。",
       "useCase": "比如：你一个人维护这个小项目时，先用它处理“.  -    .,       .”，做完自己再检查一遍。",
-      "tags": [
-        "AI 编程"
-      ],
       "meta": "JavaScript · 开源，可装在自己电脑上用 · GitHub · 2026-12-31",
       "stars": 2145,
-      "heat": 66.98725527115506,
+      "heat": 72.43137300377562,
       "language": "JavaScript",
       "pricing": "JavaScript · 开源，可装在自己电脑上用",
       "alternative": "Browser Use",
@@ -9066,31 +9063,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.776Z",
       "updatedAt": "2026-12-31T07:46:32.776Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": true,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "open",
-      "score": {
-        "value": 82,
-        "growth": 63,
-        "solo": 83,
-        "cross": 77,
-        "innovation": 58,
-        "price": 96,
-        "ease": 62,
-        "total": 76
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "Browser Use",
         "n8n",
         "Dify"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 82,
+        "growth": 53,
+        "solo": 83,
+        "cross": 60,
+        "innovation": 58,
+        "price": 96,
+        "ease": 62,
+        "total": 71
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "AI 编程"
+      ]
     },
     {
       "id": "pixverseaivideogenerator::https://play.google.com/store/apps/details?id=com.pixverseai.pixverse",
@@ -9105,46 +9105,46 @@
       "category": "音视频与创作",
       "summary": "手机上就能用。用文字或图片生成短视频，适合先试镜头再决定要不要继续做。在安卓手机的应用商店就能下载。",
       "useCase": "比如：你把刚拍的素材拿来剪，加上字幕后先导出一条能发给客户看的短视频。这一次就用在手机上就能用。",
-      "tags": [
-        "视频剪辑"
-      ],
       "meta": "Android · PHOTOGRAPHY · 免费 · Google Play · 2026-12-31",
       "stars": null,
-      "heat": 96.25943147324392,
+      "heat": 97.11737562462844,
       "language": "Android · PHOTOGRAPHY · 免费",
       "pricing": "Android · PHOTOGRAPHY · 免费",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-31T07:46:29.733Z",
-      "collectedAt": "2026-12-31T07:46:32.780Z",
+      "collectedAt": "2027-01-01T07:57:50.458Z",
       "firstSeenAt": "2026-12-31T07:46:32.780Z",
-      "lastSeenAt": "2026-12-31T07:46:32.780Z",
-      "updatedAt": "2026-12-31T07:46:32.780Z",
+      "lastSeenAt": "2027-01-01T07:57:50.458Z",
+      "updatedAt": "2027-01-01T07:57:50.458Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "free",
-      "score": {
-        "value": 76,
-        "growth": 63,
-        "solo": 67,
-        "cross": 44,
-        "innovation": 58,
-        "price": 78,
-        "ease": 96,
-        "total": 67
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "Cinetic",
         "VoiceStudio",
         "OpenCut"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 78,
+        "growth": 48,
+        "solo": 67,
+        "cross": 45,
+        "innovation": 58,
+        "price": 78,
+        "ease": 96,
+        "total": 64
+      },
+      "growthVelocity": -0.11916864706372668,
+      "growthBasis": "delta",
+      "tags": [
+        "视频剪辑"
+      ]
     },
     {
       "id": "写了本开源书讲agent外面那层harness附两套能跑的实验::https://imperry.com/book",
@@ -9159,13 +9159,9 @@
       "category": "设计与写作",
       "summary": "办事助手。写了本开源书讲助手外面那层，附两套能跑的实验。这是中文社区里有人拿出来分享的工具。",
       "useCase": "比如：客户要一版能看的稿，你先用它完成“写了本开源书讲  外面那层 ，附两套能跑的实验”，改完再发出去。",
-      "tags": [
-        "自动化",
-        "写作笔记"
-      ],
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 84.31431681222786,
+      "heat": 76.32856981619466,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "OpenDesign",
@@ -9175,31 +9171,35 @@
       "lastSeenAt": "2026-12-31T07:46:32.782Z",
       "updatedAt": "2026-12-31T07:46:32.782Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": true,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "open",
-      "score": {
-        "value": 90,
-        "growth": 63,
-        "solo": 80,
-        "cross": 34,
-        "innovation": 58,
-        "price": 96,
-        "ease": 84,
-        "total": 72
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "OpenDesign",
         "Omni Image Editor",
         "Ui.Vision"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 90,
+        "growth": 53,
+        "solo": 80,
+        "cross": 87,
+        "innovation": 58,
+        "price": 96,
+        "ease": 84,
+        "total": 78
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "自动化",
+        "写作笔记"
+      ]
     },
     {
       "id": "当godot学会了上网让aiagent直接操控浏览器gaiv03::https://bilibili.com/video/bv14n2dz9egi",
@@ -9214,12 +9214,9 @@
       "category": "AI 与 Agent",
       "summary": "办事助手。当学会了上网：让智能助手直接操控浏览器。这是中文社区里有人拿出来分享的工具。",
       "useCase": "比如：你接到一件具体的活，先用它完成“办事助手”，确认结果能用再交给对方。",
-      "tags": [
-        "自动化"
-      ],
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 99.99994517934681,
+      "heat": 79.2259085959524,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "agentic-awesome-skills",
@@ -9229,31 +9226,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.782Z",
       "updatedAt": "2026-12-31T07:46:32.782Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": true,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": true,
+      "mustSeeReason": "高分高杠杆，一人公司直接提效",
       "pricingKind": "open",
-      "score": {
-        "value": 90,
-        "growth": 63,
-        "solo": 80,
-        "cross": 48,
-        "innovation": 70,
-        "price": 96,
-        "ease": 84,
-        "total": 75
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "agentic-awesome-skills",
         "Skyfall",
         "Dinghy Chat"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 90,
+        "growth": 53,
+        "solo": 80,
+        "cross": 96,
+        "innovation": 70,
+        "price": 96,
+        "ease": 84,
+        "total": 80
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "自动化"
+      ]
     },
     {
       "id": "我做了一个免费的音视频转文字工具不用登录不限次数录音不用上传::https://freetranscribeonline.com",
@@ -9268,12 +9268,9 @@
       "category": "AI 与 Agent",
       "summary": "我做了一个免费的音视频转文字工具，不用登录、不限次数，录音不用上传。",
       "useCase": "比如：你接到一件具体的活，先用它完成“我做了一个免费的音视频转文字工具，不用登录、不限次数，录”，确认结果能用再交给对方。",
-      "tags": [
-        "语音配音"
-      ],
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 84.31431681222786,
+      "heat": 76.32856981619466,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "Skyfall",
@@ -9283,31 +9280,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.782Z",
       "updatedAt": "2026-12-31T07:46:32.782Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": false,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": false,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "freemium",
-      "score": {
-        "value": 74,
-        "growth": 63,
-        "solo": 67,
-        "cross": 34,
-        "innovation": 52,
-        "price": 78,
-        "ease": 84,
-        "total": 63
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 74,
+        "growth": 53,
+        "solo": 67,
+        "cross": 87,
+        "innovation": 52,
+        "price": 78,
+        "ease": 84,
+        "total": 69
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "语音配音"
+      ]
     },
     {
       "id": "扫完国内外80个科技官网的ai爬虫就绪度37国内大厂首页是空壳spa全场第一反而是tidb附开源数据集::https://worthtable.com/zh/reports/domains",
@@ -9322,12 +9322,9 @@
       "category": "AI 与 Agent",
       "summary": "扫完国内外 80 个科技官网的智能爬虫就绪度：37% 国内大厂首页是空壳，全场第一反而是附开源数据集。这是中文社区里有人拿出来分享的工具。",
       "useCase": "比如：你接到一件具体的活，先用它完成“扫完国内外  个科技官网的智能爬虫就绪度：% 国内大厂首”，确认结果能用再交给对方。",
-      "tags": [
-        "自动化"
-      ],
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 84.31431681222786,
+      "heat": 76.32856981619466,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "Skyfall",
@@ -9337,31 +9334,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.782Z",
       "updatedAt": "2026-12-31T07:46:32.782Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "open",
-      "score": {
-        "value": 82,
-        "growth": 63,
-        "solo": 80,
-        "cross": 34,
-        "innovation": 64,
-        "price": 96,
-        "ease": 84,
-        "total": 70
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "Skyfall",
         "Dinghy Chat",
-        "Open WebUI"
+        "ai-pose-gallery-zh"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 84,
+        "growth": 53,
+        "solo": 80,
+        "cross": 87,
+        "innovation": 64,
+        "price": 96,
+        "ease": 84,
+        "total": 77
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "自动化"
+      ]
     },
     {
       "id": "2026年的最后一天给自己做一本独一无二的2027年日历吧::https://monthpic.com/_a/monthpic-2027-photo-calendar-poster.16a2777a10.png",
@@ -9376,12 +9376,9 @@
       "category": "设计与写作",
       "summary": "年的最后一天，给自己做一本独一无二的 2027 年日历吧。这是中文社区里有人拿出来分享的工具。",
       "useCase": "比如：客户要一版能看的稿，你先用它完成“年的最后一天，给自己做一本独一无二的  年日历吧”，改完再发出去。",
-      "tags": [
-        "写作笔记"
-      ],
       "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 84.31431681222786,
+      "heat": 76.32856981619466,
       "language": null,
       "pricing": "要注册或订阅的产品，多数能先免费试用",
       "alternative": "OpenDesign",
@@ -9391,31 +9388,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.782Z",
       "updatedAt": "2026-12-31T07:46:32.782Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": false,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": false,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "freemium",
-      "score": {
-        "value": 72,
-        "growth": 63,
-        "solo": 67,
-        "cross": 34,
-        "innovation": 52,
-        "price": 78,
-        "ease": 84,
-        "total": 63
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "OpenDesign",
         "Omni Image Editor",
         "Ui.Vision"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 74,
+        "growth": 53,
+        "solo": 67,
+        "cross": 87,
+        "innovation": 52,
+        "price": 78,
+        "ease": 84,
+        "total": 69
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "写作笔记"
+      ]
     },
     {
       "id": "用blood编程语言写了个360kb的轻量级windows分屏工具bloodfancyzones兼容powertoys配置::https://blood-lang.org",
@@ -9430,12 +9430,9 @@
       "category": "个人效率",
       "summary": "用编程语言写了个 360 的轻量级分屏工具兼容配置。这是中文社区里有人拿出来分享的工具。",
       "useCase": "比如：今天的事情有点散，你先用它完成“用  编程语言写了个  的轻量级  分屏工具  （兼容 ”，避免回头再找一遍。",
-      "tags": [
-        "AI 编程"
-      ],
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 84.31431681222786,
+      "heat": 76.32856981619466,
       "language": null,
       "pricing": "开源，可免费拿走使用",
       "alternative": "anarlog",
@@ -9445,31 +9442,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.782Z",
       "updatedAt": "2026-12-31T07:46:32.782Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "open",
-      "score": {
-        "value": 80,
-        "growth": 63,
-        "solo": 94,
-        "cross": 34,
-        "innovation": 58,
-        "price": 96,
-        "ease": 84,
-        "total": 71
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "anarlog",
         "Google Gemini",
         "Acrobat Reader: PDF Converter"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 82,
+        "growth": 53,
+        "solo": 96,
+        "cross": 87,
+        "innovation": 58,
+        "price": 96,
+        "ease": 84,
+        "total": 78
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "AI 编程"
+      ]
     },
     {
       "id": "尝试做了个完全离线友好的输入法支持android和ios::https://github.com/suzukaa-a/songyan-android",
@@ -9484,46 +9484,46 @@
       "category": "音视频与创作",
       "summary": "尝试做了个完全离线友好的输入法，支持安卓和苹果手机。",
       "useCase": "比如：一条内容还差最后一步，你先用它完成“尝试做了个完全离线友好的输入法，支持  和”，看过效果再发布。",
-      "tags": [
-        "视频剪辑"
-      ],
       "meta": "开源，可免费拿走使用 · V2EX · 2026-12-31",
       "stars": null,
-      "heat": 84.31431681222786,
+      "heat": 76.32857002031092,
       "language": null,
       "pricing": "开源，可免费拿走使用",
-      "alternative": "Cinetic",
+      "alternative": "Filmora: Movie & Video Editor",
       "publishedAt": "2026-12-31T06:46:06.000Z",
       "collectedAt": "2026-12-31T07:46:32.783Z",
       "firstSeenAt": "2026-12-31T07:46:32.783Z",
       "lastSeenAt": "2026-12-31T07:46:32.783Z",
       "updatedAt": "2026-12-31T07:46:32.783Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "open",
+      "alternatives": [
+        "Filmora: Movie & Video Editor",
+        "Cinetic",
+        "TeraBox: 1TB Cloud & AI Space"
+      ],
       "score": {
-        "value": 58,
-        "growth": 63,
-        "solo": 58,
-        "cross": 34,
+        "value": 60,
+        "growth": 53,
+        "solo": 60,
+        "cross": 87,
         "innovation": 58,
         "price": 96,
         "ease": 84,
-        "total": 61
+        "total": 67
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
-      "alternatives": [
-        "Cinetic",
-        "Filmora: Movie & Video Editor",
-        "TeraBox: 1TB Cloud & AI Space"
-      ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "tags": [
+        "视频剪辑"
+      ]
     },
     {
       "id": "videodownloader::https://addons.mozilla.org/en-us/firefox/addon/all-video-downloader",
@@ -9538,47 +9538,47 @@
       "category": "音视频与创作",
       "summary": "说一句想要的感觉，就能做出歌或配乐，给视频和播客补声音。装进浏览器后就能直接用。",
       "useCase": "比如：你正在浏览器里处理一件今天要交的事，打开这个扩展做完当前这一步，确认能用再留下。",
-      "tags": [
-        "语音配音",
-        "浏览器插件"
-      ],
       "meta": "火狐扩展 · 浏览器扩展 · 2026-12-31",
       "stars": null,
-      "heat": 88.83097413103097,
+      "heat": 89.37390332209519,
       "language": "火狐扩展",
       "pricing": "火狐扩展",
       "alternative": "Wan 2.2 14B Image To Video Lightning",
       "publishedAt": "2026-12-08T09:32:07Z",
-      "collectedAt": "2026-12-31T07:46:32.784Z",
+      "collectedAt": "2027-01-01T07:57:50.464Z",
       "firstSeenAt": "2026-12-31T07:46:32.784Z",
-      "lastSeenAt": "2026-12-31T07:46:32.784Z",
-      "updatedAt": "2026-12-31T07:46:32.784Z",
+      "lastSeenAt": "2027-01-01T07:57:50.464Z",
+      "updatedAt": "2027-01-01T07:57:50.464Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": false,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": false,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "freemium",
+      "alternatives": [
+        "Wan 2.2 14B Image To Video Lightning",
+        "Filmora: Movie & Video Editor",
+        "Cinetic"
+      ],
       "score": {
-        "value": 62,
-        "growth": 63,
-        "solo": 50,
-        "cross": 64,
+        "value": 64,
+        "growth": 44,
+        "solo": 52,
+        "cross": 65,
         "innovation": 58,
         "price": 78,
         "ease": 96,
-        "total": 64
+        "total": 61
       },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
-      "alternatives": [
-        "Wan 2.2 14B Image To Video Lightning",
-        "Cinetic",
-        "Filmora: Movie & Video Editor"
-      ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "growthVelocity": -0.33431906966386626,
+      "growthBasis": "delta",
+      "tags": [
+        "语音配音",
+        "浏览器插件"
+      ]
     },
     {
       "id": "terabox1tbcloudaispace::https://apps.apple.com/us/app/terabox-1tb-cloud-ai-space/id1509453185",
@@ -9593,12 +9593,9 @@
       "category": "音视频与创作",
       "summary": "在浏览器里打开常用聊天助手，写东西、查资料不用来回切换。在苹果电脑上就能打开使用。",
       "useCase": "比如：你在苹果电脑上赶一份今天要交的活，用这个应用做完当前这一步，自己看过再发给对方。",
-      "tags": [
-        "桌面效率"
-      ],
       "meta": "苹果电脑 · 效率 · 免费 · Mac 应用 · 2026-12-31",
       "stars": null,
-      "heat": 98.53918971448591,
+      "heat": 79.22590923154517,
       "language": "苹果电脑 · 效率 · 免费",
       "pricing": "苹果电脑 · 效率 · 免费",
       "alternative": "Cinetic",
@@ -9608,31 +9605,34 @@
       "lastSeenAt": "2026-12-31T07:46:32.785Z",
       "updatedAt": "2026-12-31T07:46:32.785Z",
       "curated": false,
-      "dataOrigin": "live",
+      "dataOrigin": "migrated",
       "isSeed": false,
+      "isFree": true,
       "isAgent": false,
       "isMajorUpdate": false,
-      "isFree": true,
+      "isMustSee": false,
+      "mustSeeReason": null,
       "pricingKind": "free",
-      "score": {
-        "value": 80,
-        "growth": 63,
-        "solo": 72,
-        "cross": 96,
-        "innovation": 52,
-        "price": 78,
-        "ease": 96,
-        "total": 76
-      },
-      "growthVelocity": 0,
-      "growthBasis": "recency",
       "alternatives": [
         "Cinetic",
         "VoiceStudio",
         "OpenCut"
       ],
-      "isMustSee": false,
-      "mustSeeReason": null
+      "score": {
+        "value": 80,
+        "growth": 53,
+        "solo": 72,
+        "cross": 97,
+        "innovation": 52,
+        "price": 78,
+        "ease": 96,
+        "total": 74
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "tags": [
+        "桌面效率"
+      ]
     },
     {
       "id": "tutti::https://macupdate.com/app/mac/65785/tutti",
@@ -9647,21 +9647,240 @@
       "category": "音视频与创作",
       "summary": "随手记下想法和待办，回头查找也方便。在苹果电脑上就能打开使用。",
       "useCase": "比如：开会时记下的三点还散着，你在苹果电脑上收进同一本笔记，晚上按这三点改方案。这一次就用在随手记下想法和待办，回头查找也方。",
-      "tags": [
-        "写作笔记",
-        "桌面效率"
-      ],
       "meta": "苹果电脑 · 独立应用 · Mac 应用 · 2026-12-31",
       "stars": null,
-      "heat": 64.12758256452013,
+      "heat": 63.268781959889616,
       "language": "苹果电脑 · 独立应用",
       "pricing": "苹果电脑 · 独立应用",
       "alternative": "Cinetic",
       "publishedAt": "2026-12-31T07:46:26.609Z",
-      "collectedAt": "2026-12-31T07:46:32.786Z",
+      "collectedAt": "2027-01-01T07:57:50.466Z",
       "firstSeenAt": "2026-12-31T07:46:32.786Z",
-      "lastSeenAt": "2026-12-31T07:46:32.786Z",
-      "updatedAt": "2026-12-31T07:46:32.786Z",
+      "lastSeenAt": "2027-01-01T07:57:50.466Z",
+      "updatedAt": "2027-01-01T07:57:50.466Z",
+      "curated": false,
+      "dataOrigin": "migrated",
+      "isSeed": false,
+      "isFree": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isMustSee": false,
+      "mustSeeReason": null,
+      "pricingKind": "freemium",
+      "alternatives": [
+        "Cinetic",
+        "VoiceStudio",
+        "OpenCut"
+      ],
+      "score": {
+        "value": 52,
+        "growth": 30,
+        "solo": 48,
+        "cross": 51,
+        "innovation": 52,
+        "price": 78,
+        "ease": 96,
+        "total": 52
+      },
+      "growthVelocity": -1.13732569102871,
+      "growthBasis": "delta",
+      "tags": [
+        "写作笔记",
+        "桌面效率"
+      ]
+    },
+    {
+      "id": "bleed::https://bleed.build",
+      "name": "bleed",
+      "url": "https://bleed.build/",
+      "sourceUrl": "https://github.com/anomalyco/bleed",
+      "source": "GitHub",
+      "sources": [
+        "GitHub"
+      ],
+      "license": "开源",
+      "category": "设计与写作",
+      "summary": "做海报、封面和页面，改一处不用整张重做。代码公开，想改也可以自己改。同属设计与写作，这是其中第2款开源选择。同属设计与写作，这是其中第2款开源选择。",
+      "useCase": "比如：客户要一版能看的稿，你先用它完成“. ,  ,  ,     ,    . ,  .”，改完再发出去。",
+      "tags": [
+        "生图设计",
+        "写作笔记"
+      ],
+      "meta": "开源，可免费拿走使用 · GitHub · 2027-01-01",
+      "stars": 1278,
+      "heat": 62.11221939241902,
+      "language": null,
+      "pricing": "开源，可免费拿走使用",
+      "alternative": "OpenDesign",
+      "publishedAt": "2026-12-29T14:47:44Z",
+      "collectedAt": "2027-01-01T07:57:50.452Z",
+      "firstSeenAt": "2027-01-01T07:57:50.452Z",
+      "lastSeenAt": "2027-01-01T07:57:50.452Z",
+      "updatedAt": "2027-01-01T07:57:50.452Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": true,
+      "pricingKind": "open",
+      "score": {
+        "value": 74,
+        "growth": 63,
+        "solo": 70,
+        "cross": 73,
+        "innovation": 58,
+        "price": 96,
+        "ease": 62,
+        "total": 71
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "OpenDesign",
+        "Omni Image Editor",
+        "Ui.Vision"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "aiposegalleryzh::https://github.com/anhao/ai-pose-gallery-zh",
+      "name": "ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "sourceUrl": "https://github.com/trending",
+      "source": "GitHub",
+      "sources": [
+        "GitHub"
+      ],
+      "license": "开源",
+      "category": "AI 与 Agent",
+      "summary": "在手机或网页上问问题、看图、改文字，适合出门时先处理一件急事。代码公开，想改也可以自己改。",
+      "useCase": "比如：你接到一件具体的活，先用它完成“在手机或网页上问问题、看图、改文字，适合出门时先处理一件”，确认结果能用再交给对方。",
+      "tags": [
+        "网页制作"
+      ],
+      "meta": "TypeScript · 开源，可装在自己电脑上用 · GitHub · 2027-01-01",
+      "stars": 13817,
+      "heat": 82.77533171698451,
+      "language": "TypeScript",
+      "pricing": "TypeScript · 开源，可装在自己电脑上用",
+      "alternative": "Skyfall",
+      "publishedAt": "2027-01-01T07:57:45.992Z",
+      "collectedAt": "2027-01-01T07:57:50.453Z",
+      "firstSeenAt": "2027-01-01T07:57:50.453Z",
+      "lastSeenAt": "2027-01-01T07:57:50.453Z",
+      "updatedAt": "2027-01-01T07:57:50.453Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": true,
+      "pricingKind": "open",
+      "score": {
+        "value": 82,
+        "growth": 63,
+        "solo": 75,
+        "cross": 87,
+        "innovation": 58,
+        "price": 96,
+        "ease": 62,
+        "total": 76
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Skyfall",
+        "Dinghy Chat",
+        "MinerU"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "agenthire::https://agenthire.cc",
+      "name": "AgentHire",
+      "url": "https://agenthire.cc/",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51143365",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "license": "闭源",
+      "category": "AI 与 Agent",
+      "summary": "办事助手。这是一套现成技能包，帮你把一类重复工作交给助手去做。这是开发者社区里正在讨论的可用工具。",
+      "useCase": "比如：你接到一件具体的活，先用它完成“办事助手”，确认结果能用再交给对方。这一次就用在办事助手。",
+      "tags": [
+        "自动化"
+      ],
+      "meta": "要注册或订阅的产品，多数能先免费试用 · Hacker News · 2027-01-01",
+      "stars": null,
+      "heat": 43.67855540936995,
+      "language": null,
+      "pricing": "要注册或订阅的产品，多数能先免费试用",
+      "alternative": "agentic-awesome-skills",
+      "publishedAt": "2027-01-01T05:48:28Z",
+      "collectedAt": "2027-01-01T07:57:50.453Z",
+      "firstSeenAt": "2027-01-01T07:57:50.453Z",
+      "lastSeenAt": "2027-01-01T07:57:50.453Z",
+      "updatedAt": "2027-01-01T07:57:50.453Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": true,
+      "isMajorUpdate": false,
+      "isFree": false,
+      "pricingKind": "freemium",
+      "score": {
+        "value": 74,
+        "growth": 63,
+        "solo": 67,
+        "cross": 24,
+        "innovation": 52,
+        "price": 78,
+        "ease": 84,
+        "total": 62
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "agentic-awesome-skills",
+        "Skyfall",
+        "Dinghy Chat"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "photobomb3d::https://henrygetz.github.io/photobomb3d",
+      "name": "PhotoBomb3D",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51143447",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "license": "闭源",
+      "category": "设计与写作",
+      "summary": "修图。做立体模型或人物造型，适合先打样、再决定要不要做实物。这是开发者社区里正在讨论的可用工具。",
+      "useCase": "比如：客户要一版能看的稿，你先用它完成“:  –”，改完再发出去。",
+      "tags": [
+        "生图设计",
+        "写作笔记",
+        "3D 与游戏"
+      ],
+      "meta": "要注册或订阅的产品，多数能先免费试用 · Hacker News · 2027-01-01",
+      "stars": null,
+      "heat": 99.99991068246338,
+      "language": null,
+      "pricing": "要注册或订阅的产品，多数能先免费试用",
+      "alternative": "OpenDesign",
+      "publishedAt": "2027-01-01T06:00:27Z",
+      "collectedAt": "2027-01-01T07:57:50.454Z",
+      "firstSeenAt": "2027-01-01T07:57:50.454Z",
+      "lastSeenAt": "2027-01-01T07:57:50.454Z",
+      "updatedAt": "2027-01-01T07:57:50.454Z",
       "curated": false,
       "dataOrigin": "live",
       "isSeed": false,
@@ -9670,21 +9889,454 @@
       "isFree": false,
       "pricingKind": "freemium",
       "score": {
-        "value": 50,
+        "value": 68,
         "growth": 63,
-        "solo": 46,
-        "cross": 45,
+        "solo": 59,
+        "cross": 97,
         "innovation": 52,
         "price": 78,
-        "ease": 96,
-        "total": 57
+        "ease": 84,
+        "total": 70
       },
       "growthVelocity": 0,
       "growthBasis": "recency",
       "alternatives": [
+        "OpenDesign",
+        "Omni Image Editor",
+        "Ui.Vision"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "boardmcpconnectsanaiassistanttoonegroupchat::https://aithatsee.com/docs/board-mcp",
+      "name": "Board MCP connects an AI assistant to one group chat",
+      "url": "https://aithatsee.com/docs/board-mcp",
+      "sourceUrl": "https://news.ycombinator.com/item?id=51143289",
+      "source": "Hacker News",
+      "sources": [
+        "Hacker News"
+      ],
+      "license": "闭源",
+      "category": "AI 与 Agent",
+      "summary": "用聊天的方式帮你写东西、改稿、查资料、想办法。这是开发者社区里正在讨论的可用工具。",
+      "useCase": "比如：客户要一版新说明，你把要求说清楚，改完自己再看一遍后发出。这一次就用在用聊天的方式帮你写东西、改稿、查。",
+      "tags": [
+        "写作笔记"
+      ],
+      "meta": "要注册或订阅的产品，多数能先免费试用 · Hacker News · 2027-01-01",
+      "stars": null,
+      "heat": 43.67855540936995,
+      "language": null,
+      "pricing": "要注册或订阅的产品，多数能先免费试用",
+      "alternative": "Local LLM Leaderboard",
+      "publishedAt": "2027-01-01T05:32:56Z",
+      "collectedAt": "2027-01-01T07:57:50.454Z",
+      "firstSeenAt": "2027-01-01T07:57:50.454Z",
+      "lastSeenAt": "2027-01-01T07:57:50.454Z",
+      "updatedAt": "2027-01-01T07:57:50.454Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": false,
+      "pricingKind": "freemium",
+      "score": {
+        "value": 68,
+        "growth": 63,
+        "solo": 63,
+        "cross": 24,
+        "innovation": 52,
+        "price": 78,
+        "ease": 84,
+        "total": 60
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Local LLM Leaderboard",
+        "Harness Leaderboard",
+        "Skyfall"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "minimaxh3turboloras::https://huggingface.co/spaces/alexsinhf/minimax-h3-turbo-loras",
+      "name": "MiniMax H3 Turbo Loras",
+      "url": "https://huggingface.co/spaces/AlexSinHF/MiniMax-H3-Turbo-Loras",
+      "sourceUrl": "https://huggingface.co/spaces/AlexSinHF/MiniMax-H3-Turbo-Loras",
+      "source": "Hugging Face",
+      "sources": [
+        "Hugging Face"
+      ],
+      "license": "开源",
+      "category": "音视频与创作",
+      "summary": "用来生成或调整画面素材，适合先出一版再挑选能用的。打开网页就能先试用。",
+      "useCase": "比如：一条内容还差最后一步，你先用它完成“-  +”，看过效果再发布。",
+      "tags": [
+        "网页制作"
+      ],
+      "meta": "gradio · 开源，可装在自己电脑上用 · Hugging Face · 2027-01-01",
+      "stars": 120,
+      "heat": 57.599897129933495,
+      "language": "gradio",
+      "pricing": "gradio · 开源，可装在自己电脑上用",
+      "alternative": "Filmora: Movie & Video Editor",
+      "publishedAt": "2026-08-18T20:41:14.000Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
+      "firstSeenAt": "2027-01-01T07:57:50.461Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": true,
+      "pricingKind": "open",
+      "score": {
+        "value": 68,
+        "growth": 63,
+        "solo": 63,
+        "cross": 64,
+        "innovation": 64,
+        "price": 96,
+        "ease": 62,
+        "total": 68
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Filmora: Movie & Video Editor",
         "Cinetic",
-        "VoiceStudio",
-        "OpenCut"
+        "TeraBox: 1TB Cloud & AI Space"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "给上个月做的mac本地版本工具做了次大改v0701个文件夹装下每一版附里程碑墙与多副本同步::https://raw.githubusercontent.com/topkyo/agent-fuse/master/assets/app-preview.png",
+      "name": "给上个月做的 Mac 本地版本工具做了次大改（v0.7.0）：1 个文件夹装下每一版，附里程碑墙与多副本同步",
+      "url": "https://raw.githubusercontent.com/topkyo/agent-fuse/master/assets/app-preview.png",
+      "sourceUrl": "https://www.v2ex.com/t/1269236",
+      "source": "V2EX",
+      "sources": [
+        "V2EX"
+      ],
+      "license": "开源",
+      "category": "独立开发",
+      "summary": "给上个月做的本地版本工具做了次大改：1 个文件夹装下每一版，附里程碑墙与多副本同步。这是中文社区里有人拿出来分享的工具。",
+      "useCase": "比如：你一个人维护这个小项目时，先用它处理“给上个月做的  本地版本工具做了次大改（..）： 个文件”，做完自己再检查一遍。",
+      "tags": [
+        "桌面效率"
+      ],
+      "meta": "开源，可免费拿走使用 · V2EX · 2027-01-01",
+      "stars": null,
+      "heat": 63.93130028670985,
+      "language": null,
+      "pricing": "开源，可免费拿走使用",
+      "alternative": "Browser Use",
+      "publishedAt": "2027-01-01T05:07:34.000Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
+      "firstSeenAt": "2027-01-01T07:57:50.461Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": true,
+      "pricingKind": "open",
+      "score": {
+        "value": 86,
+        "growth": 63,
+        "solo": 88,
+        "cross": 29,
+        "innovation": 64,
+        "price": 96,
+        "ease": 84,
+        "total": 72
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Browser Use",
+        "n8n",
+        "Dify"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "我做了个mac截图工具maxcap内置画板还能截几秒前的画面::https://v2ex-board-270101.maxcap.pages.dev/strip.jpg",
+      "name": "我做了个 Mac 截图工具 MaxCap，内置画板，还能截几秒前的画面",
+      "url": "https://v2ex-board-270101.maxcap.pages.dev/strip.jpg",
+      "sourceUrl": "https://www.v2ex.com/t/1269243",
+      "source": "V2EX",
+      "sources": [
+        "V2EX"
+      ],
+      "license": "闭源",
+      "category": "AI 与 Agent",
+      "summary": "我做了个截图工具，内置画板，还能截几秒前的画面。这是中文社区里有人拿出来分享的工具。",
+      "useCase": "比如：你接到一件具体的活，先用它完成“我做了个截图工具，内置画板，还能截几秒前的画面”，确认结果能用再交给对方。",
+      "tags": [
+        "自动化"
+      ],
+      "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2027-01-01",
+      "stars": null,
+      "heat": 63.93130028670985,
+      "language": null,
+      "pricing": "要注册或订阅的产品，多数能先免费试用",
+      "alternative": "Skyfall",
+      "publishedAt": "2027-01-01T05:50:09.000Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
+      "firstSeenAt": "2027-01-01T07:57:50.461Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": false,
+      "pricingKind": "freemium",
+      "score": {
+        "value": 72,
+        "growth": 63,
+        "solo": 67,
+        "cross": 29,
+        "innovation": 52,
+        "price": 78,
+        "ease": 84,
+        "total": 62
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Skyfall",
+        "Dinghy Chat",
+        "ai-pose-gallery-zh"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "换个ai又要重新介绍一遍自己我做了一个开源的个人记忆库::https://github.com/hpoenixf/fundlix-pass",
+      "name": "换个 AI，又要重新介绍一遍自己？我做了一个开源的个人记忆库",
+      "url": "https://github.com/hpoenixf/fundlix-pass",
+      "sourceUrl": "https://www.v2ex.com/t/1269255",
+      "source": "V2EX",
+      "sources": [
+        "V2EX"
+      ],
+      "license": "开源",
+      "category": "独立开发",
+      "summary": "换个智能，又要重新介绍一遍自己？我做了一个开源的个人记忆库。",
+      "useCase": "比如：你一个人维护这个小项目时，先用它处理“换个 ，又要重新介绍一遍自己”，做完自己再检查一遍。",
+      "tags": [
+        "AI 编程"
+      ],
+      "meta": "开源，可免费拿走使用 · V2EX · 2027-01-01",
+      "stars": null,
+      "heat": 63.93130028670985,
+      "language": null,
+      "pricing": "开源，可免费拿走使用",
+      "alternative": "Browser Use",
+      "publishedAt": "2027-01-01T07:04:08.000Z",
+      "collectedAt": "2027-01-01T07:57:50.461Z",
+      "firstSeenAt": "2027-01-01T07:57:50.461Z",
+      "lastSeenAt": "2027-01-01T07:57:50.461Z",
+      "updatedAt": "2027-01-01T07:57:50.461Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": true,
+      "pricingKind": "open",
+      "score": {
+        "value": 72,
+        "growth": 63,
+        "solo": 85,
+        "cross": 29,
+        "innovation": 64,
+        "price": 96,
+        "ease": 84,
+        "total": 68
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Browser Use",
+        "n8n",
+        "Dify"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "开源多协议支持投屏接收器支持airplaydlna乐播lelink::https://github.com/bjzhou/purecast",
+      "name": "开源多协议支持投屏接收器，支持 Airplay,DLNA,乐播 Lelink",
+      "url": "https://github.com/bjzhou/PureCast",
+      "sourceUrl": "https://www.v2ex.com/t/1269240",
+      "source": "V2EX",
+      "sources": [
+        "V2EX"
+      ],
+      "license": "开源",
+      "category": "独立开发",
+      "summary": "开源多协议支持投屏接收器，支持 , ,乐播。这是中文社区里有人拿出来分享的工具。",
+      "useCase": "比如：你一个人维护这个小项目时，先用它处理“开源多协议支持投屏接收器，支持 ,,乐播”，做完自己再检查一遍。",
+      "tags": [
+        "AI 编程"
+      ],
+      "meta": "开源，可免费拿走使用 · V2EX · 2027-01-01",
+      "stars": null,
+      "heat": 75.824922333809,
+      "language": null,
+      "pricing": "开源，可免费拿走使用",
+      "alternative": "Browser Use",
+      "publishedAt": "2027-01-01T05:42:48.000Z",
+      "collectedAt": "2027-01-01T07:57:50.462Z",
+      "firstSeenAt": "2027-01-01T07:57:50.462Z",
+      "lastSeenAt": "2027-01-01T07:57:50.462Z",
+      "updatedAt": "2027-01-01T07:57:50.462Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": true,
+      "pricingKind": "open",
+      "score": {
+        "value": 72,
+        "growth": 63,
+        "solo": 80,
+        "cross": 38,
+        "innovation": 58,
+        "price": 96,
+        "ease": 84,
+        "total": 68
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Browser Use",
+        "n8n",
+        "Dify"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "之前在钛盘里没做好的同步盘我们拆出来用rust重做成了独立产品tfile::https://tfile.app",
+      "name": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
+      "url": "https://www.tfile.app/",
+      "sourceUrl": "https://www.v2ex.com/t/1269231",
+      "source": "V2EX",
+      "sources": [
+        "V2EX"
+      ],
+      "license": "闭源",
+      "category": "AI 与 Agent",
+      "summary": "之前在钛盘里没做好的同步盘，我们拆出来用重做成了独立产品。这是中文社区里有人拿出来分享的工具。",
+      "useCase": "比如：你接到一件具体的活，先用它完成“之前在钛盘里没做好的同步盘，我们拆出来用重做成了独立产品”，确认结果能用再交给对方。",
+      "tags": [
+        "自动化"
+      ],
+      "meta": "要注册或订阅的产品，多数能先免费试用 · V2EX · 2027-01-01",
+      "stars": null,
+      "heat": 99.99991068246338,
+      "language": null,
+      "pricing": "要注册或订阅的产品，多数能先免费试用",
+      "alternative": "Skyfall",
+      "publishedAt": "2027-01-01T04:32:49.000Z",
+      "collectedAt": "2027-01-01T07:57:50.462Z",
+      "firstSeenAt": "2027-01-01T07:57:50.462Z",
+      "lastSeenAt": "2027-01-01T07:57:50.462Z",
+      "updatedAt": "2027-01-01T07:57:50.462Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": false,
+      "pricingKind": "freemium",
+      "score": {
+        "value": 66,
+        "growth": 63,
+        "solo": 65,
+        "cross": 99,
+        "innovation": 52,
+        "price": 78,
+        "ease": 84,
+        "total": 71
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "Skyfall",
+        "Dinghy Chat",
+        "ai-pose-gallery-zh"
+      ],
+      "isMustSee": false,
+      "mustSeeReason": null
+    },
+    {
+      "id": "crest::https://macupdate.com/app/mac/65624/crest",
+      "name": "Crest",
+      "url": "https://www.macupdate.com/app/mac/65624/crest",
+      "sourceUrl": "https://www.macupdate.com/app/mac/65624/crest",
+      "source": "Mac 应用",
+      "sources": [
+        "Mac 应用"
+      ],
+      "license": "闭源",
+      "category": "个人效率",
+      "summary": "随手记下想法和待办，回头查找也方便。在苹果电脑上就能打开使用。同属个人效率，这是其中第2款闭源选择。",
+      "useCase": "比如：开会时记下的三点还散着，你在苹果电脑上收进同一本笔记，晚上按这三点改方案。这一次就用在随手记下想法和待办，回头查找也方，这是另一种用法。",
+      "tags": [
+        "写作笔记",
+        "桌面效率"
+      ],
+      "meta": "苹果电脑 · 独立应用 · Mac 应用 · 2027-01-01",
+      "stars": null,
+      "heat": 57.16928336218399,
+      "language": "苹果电脑 · 独立应用",
+      "pricing": "苹果电脑 · 独立应用",
+      "alternative": "anarlog",
+      "publishedAt": "2027-01-01T07:57:45.221Z",
+      "collectedAt": "2027-01-01T07:57:50.466Z",
+      "firstSeenAt": "2027-01-01T07:57:50.466Z",
+      "lastSeenAt": "2027-01-01T07:57:50.466Z",
+      "updatedAt": "2027-01-01T07:57:50.466Z",
+      "curated": false,
+      "dataOrigin": "live",
+      "isSeed": false,
+      "isAgent": false,
+      "isMajorUpdate": false,
+      "isFree": false,
+      "pricingKind": "freemium",
+      "score": {
+        "value": 54,
+        "growth": 63,
+        "solo": 68,
+        "cross": 41,
+        "innovation": 52,
+        "price": 78,
+        "ease": 96,
+        "total": 60
+      },
+      "growthVelocity": 0,
+      "growthBasis": "recency",
+      "alternatives": [
+        "anarlog",
+        "Open Notebook",
+        "PawMuse"
       ],
       "isMustSee": false,
       "mustSeeReason": null
